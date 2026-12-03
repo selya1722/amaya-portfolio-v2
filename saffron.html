@@ -1,0 +1,2393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saffron Kitchen & Bar | Case Study</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        /* ==============================
+           DESIGN TOKENS
+        ============================== */
+
+        :root {
+            --bg: #08090f;
+            --surface: #11121c;
+            --text: #f5f3f8;
+            --muted: #a2a2b5;
+            --pink: #ec72bd;
+            --purple: #b28aff;
+            --border: rgba(255,255,255,.09);
+            --gradient: linear-gradient(
+                90deg, #ec72bd, #b28aff, #689aff
+            );
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 120px;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--text);
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.8;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        button {
+            font: inherit;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        figure {
+            margin: 0;
+        }
+
+        h1, h2, h3, p {
+            margin-top: 0;
+        }
+
+        .wrapper {
+            width: 90%;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+
+        .gradient-text {
+            background: var(--gradient);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        /* ==============================
+           NAVIGATION
+        ============================== */
+
+        .navbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: rgba(8,9,15,.92);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .nav-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 74px;
+            gap: 20px;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: 800;
+            letter-spacing: -2px;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: var(--muted);
+            font-size: 14px;
+            font-weight: 500;
+            transition: color .2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--pink);
+        }
+
+        .nav-contact {
+            border: 1px solid rgba(236,114,189,.3);
+            background: rgba(236,114,189,.08);
+            padding: 9px 20px;
+            border-radius: 40px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        /* ==============================
+           HERO
+        ============================== */
+
+        .hero {
+            padding: 65px 0 50px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            color: var(--muted);
+            font-size: 14px;
+            margin-bottom: 60px;
+        }
+
+        .back-link:hover {
+            color: var(--pink);
+        }
+
+        .eyebrow {
+            color: var(--pink);
+            text-transform: uppercase;
+            font-size: 11px;
+            letter-spacing: 2.5px;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .hero-title {
+            font-size: clamp(2.6rem, 5.5vw, 4.8rem);
+            line-height: 1.12;
+            letter-spacing: -.045em;
+            font-weight: 700;
+            max-width: 1050px;
+            margin-bottom: 28px;
+        }
+
+        .hero-description {
+            max-width: 780px;
+            color: var(--muted);
+            font-size: clamp(1rem, 1.4vw, 1.2rem);
+            line-height: 1.9;
+            margin-bottom: 45px;
+        }
+
+        /* Project metadata — no cards */
+
+        .project-meta {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0,1fr));
+            gap: 30px;
+            padding: 28px 0;
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 45px;
+        }
+
+        .meta-item span {
+            display: block;
+            color: var(--muted);
+            font-size: 12px;
+            margin-bottom: 8px;
+        }
+
+        .meta-item strong {
+            font-size: 15px;
+            font-weight: 600;
+        }
+
+        /* ==============================
+           SCREENSHOTS
+        ============================== */
+
+        .screen-image {
+            width: 100%;
+            height: auto;
+            border-radius: 14px;
+            border: 1px solid var(--border);
+            cursor: zoom-in;
+            transition: opacity .25s ease;
+        }
+
+        .screen-image:hover {
+            opacity: .94;
+        }
+
+        figcaption {
+            color: var(--muted);
+            font-size: 12px;
+            margin-top: 13px;
+            line-height: 1.6;
+        }
+
+        /* ==============================
+           SECTION NAVIGATION
+        ============================== */
+
+        .section-navigation {
+            position: sticky;
+            top: 74px;
+            z-index: 80;
+            background: rgba(8,9,15,.95);
+            backdrop-filter: blur(20px);
+            border-top: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+            overflow-x: auto;
+            scrollbar-width: none;
+            padding: 16px 0;
+        }
+
+        .section-links::-webkit-scrollbar {
+            display: none;
+        }
+
+        .section-links a {
+            white-space: nowrap;
+            color: var(--muted);
+            font-size: 12px;
+            transition: color .2s;
+        }
+
+        .section-links a:hover,
+        .section-links a.active {
+            color: var(--pink);
+        }
+
+        /* ==============================
+           EDITORIAL SECTIONS
+        ============================== */
+
+        .study-section {
+            padding: 90px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .section-label {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 11px;
+            font-weight: 600;
+            margin-bottom: 26px;
+        }
+
+        .section-label span {
+            color: var(--pink);
+        }
+
+        .section-label::after {
+            content: "";
+            width: 40px;
+            height: 1px;
+            background: var(--pink);
+            opacity: .5;
+        }
+
+        .section-title {
+            font-size: clamp(1.9rem, 3.5vw, 3rem);
+            line-height: 1.2;
+            letter-spacing: -.035em;
+            font-weight: 650;
+            max-width: 850px;
+            margin-bottom: 28px;
+        }
+
+        .section-intro {
+            font-size: 17px;
+            color: var(--muted);
+            max-width: 800px;
+            margin-bottom: 40px;
+        }
+
+        .reading-width {
+            max-width: 780px;
+        }
+
+        .reading-width p {
+            font-size: 16px;
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .two-column {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        /* ==============================
+           DESIGN OBJECTIVES
+        ============================== */
+
+        .objective-grid {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 35px;
+            margin-top: 45px;
+        }
+
+        .objective {
+            border-top: 1px solid rgba(236,114,189,.35);
+            padding-top: 24px;
+        }
+
+        .objective-number {
+            font-size: 14px;
+            color: var(--pink);
+            font-weight: 600;
+        }
+
+        .objective h3 {
+            margin: 14px 0 10px;
+            font-size: 19px;
+        }
+
+        .objective p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        /* ==============================
+           WEBSITE STRUCTURE
+        ============================== */
+
+        .platform-grid {
+            display: grid;
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .platform-item {
+            padding: 27px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .platform-item h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .platform-item p {
+            color: var(--muted);
+            max-width: 450px;
+            font-size: 15px;
+        }
+
+        .small-label {
+            color: var(--pink);
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        /* ==============================
+           USER JOURNEY
+        ============================== */
+
+        .journey-grid {
+            display: grid;
+            grid-template-columns: repeat(4,minmax(0,1fr));
+            gap: 28px;
+            margin-top: 45px;
+        }
+
+        .journey-step {
+            position: relative;
+            padding-top: 28px;
+            border-top: 1px solid rgba(178,138,255,.35);
+        }
+
+        .journey-number {
+            position: absolute;
+            top: -15px;
+            left: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            background: #21162d;
+            border: 1px solid #824fa1;
+            color: var(--purple);
+            font-size: 11px;
+        }
+
+        .journey-step h3 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .journey-step p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .journey-screen {
+            display: block;
+            color: var(--pink);
+            font-size: 11px;
+            margin-top: 18px;
+        }
+
+        /* ==============================
+           DESIGN DECISIONS
+        ============================== */
+
+        .decision {
+            display: grid;
+            grid-template-columns: .9fr 1.2fr;
+            gap: 55px;
+            align-items: center;
+            padding: 45px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .decision.reverse .decision-copy {
+            order: 2;
+        }
+
+        .decision.reverse figure {
+            order: 1;
+        }
+
+        .decision-index {
+            color: var(--pink);
+            font-size: 13px;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .decision h3 {
+            font-size: clamp(1.4rem,2.5vw,2rem);
+            line-height: 1.3;
+            letter-spacing: -.025em;
+            margin-bottom: 18px;
+        }
+
+        .decision p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .decision-details {
+            margin-top: 24px;
+        }
+
+        .decision-details h4 {
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .decision-details ul {
+            padding-left: 18px;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .decision-details li {
+            margin-bottom: 10px;
+        }
+
+        .decision-details li::marker {
+            color: var(--pink);
+        }
+
+        .decision-details strong {
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        /* ==============================
+           VISUAL DESIGN LANGUAGE
+        ============================== */
+
+        .palette {
+            display: grid;
+            grid-template-columns: repeat(5,minmax(0,1fr));
+            gap: 16px;
+            margin: 35px 0 45px;
+        }
+
+        .swatch {
+            width: 100%;
+            aspect-ratio: 1.3 / 1;
+            border-radius: 10px;
+            border: 1px solid var(--border);
+            margin-bottom: 12px;
+        }
+
+        .palette-item strong {
+            display: block;
+            font-size: 13px;
+        }
+
+        .palette-item span {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .type-showcase {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .type-sample {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            padding: 35px;
+            border-radius: 12px;
+        }
+
+        .display-type {
+            font-family: Georgia, serif;
+            color: #e9a13b;
+            font-size: clamp(2rem,4vw,3.2rem);
+            line-height: 1.3;
+            margin: 20px 0;
+        }
+
+        .body-type {
+            font-family: 'Inter',sans-serif;
+            color: #f3e3c3;
+            font-size: clamp(1.7rem,3vw,2.5rem);
+            margin: 20px 0;
+        }
+
+        .type-sample p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 0;
+        }
+
+        /* ==============================
+           FINAL PRODUCT SCREENS
+        ============================== */
+
+        .showcase {
+            margin-top: 50px;
+        }
+
+        .showcase-header {
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+            gap: 20px;
+            margin-bottom: 18px;
+        }
+
+        .showcase-header h3 {
+            font-size: 22px;
+            margin-bottom: 0;
+        }
+
+        .showcase-header span {
+            font-size: 11px;
+            color: var(--muted);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .showcase p {
+            color: var(--muted);
+            font-size: 15px;
+            max-width: 750px;
+            margin-bottom: 25px;
+        }
+
+        .screen-grid {
+            display: grid;
+            grid-template-columns: repeat(2,minmax(0,1fr));
+            gap: 25px;
+            margin-top: 35px;
+        }
+
+        /* ==============================
+           MOBILE SCREEN GALLERY
+        ============================== */
+
+        .phone-gallery {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 35px;
+            max-width: 1000px;
+            margin: 45px auto 0;
+        }
+
+        .phone-frame {
+            background: #12121a;
+            border: 5px solid #292832;
+            border-radius: 32px;
+            padding: 5px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0,0,0,.25);
+        }
+
+        .phone-frame img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 22px;
+            cursor: zoom-in;
+        }
+
+        .phone-gallery figcaption {
+            text-align: center;
+        }
+
+        /* ==============================
+           DEVELOPMENT & REFLECTION
+        ============================== */
+
+        .process-row {
+            display: grid;
+            grid-template-columns: 65px minmax(0,1fr) 1.6fr;
+            gap: 25px;
+            align-items: start;
+            border-top: 1px solid var(--border);
+            padding: 30px 0;
+        }
+
+        .process-number {
+            font-size: 14px;
+            color: var(--pink);
+        }
+
+        .process-row h3 {
+            font-size: 20px;
+            margin-bottom: 0;
+        }
+
+        .process-row p {
+            color: var(--muted);
+            font-size: 15px;
+            margin: 0;
+        }
+
+        /* ==============================
+           FINAL CTA
+        ============================== */
+
+        .project-cta {
+            padding: 80px 0;
+        }
+
+        .cta-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .primary-btn,
+        .secondary-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 48px;
+            padding: 12px 26px;
+            border-radius: 10px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: transform .2s, opacity .2s;
+        }
+
+        .primary-btn {
+            background: var(--gradient);
+            color: #101018;
+        }
+
+        .secondary-btn {
+            border: 1px solid var(--border);
+            color: var(--text);
+        }
+
+        .primary-btn:hover,
+        .secondary-btn:hover {
+            transform: translateY(-3px);
+        }
+
+        /* ==============================
+           FOOTER
+        ============================== */
+
+        .footer {
+            border-top: 1px solid var(--border);
+            padding: 40px 0;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+        }
+
+        .footer p {
+            color: var(--muted);
+            font-size: 12px;
+            margin: 0;
+        }
+
+        .footer-logo {
+            font-size: 22px;
+            font-weight: 800;
+        }
+
+        /* ==============================
+           IMAGE LIGHTBOX
+        ============================== */
+
+        .lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 999;
+            background: rgba(0,0,0,.94);
+            width: 100%;
+            height: 100%;
+            max-width: none;
+            max-height: none;
+            border: 0;
+            padding: 50px 25px;
+            margin: 0;
+            color: white;
+        }
+
+        .lightbox[open] {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .lightbox img {
+            max-width: 94vw;
+            max-height: 86vh;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: 6px;
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: 20px;
+            right: 25px;
+            background: rgba(255,255,255,.1);
+            border: 1px solid rgba(255,255,255,.2);
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            color: white;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        a:focus-visible,
+        button:focus-visible,
+        img[tabindex]:focus-visible {
+            outline: 2px solid var(--pink);
+            outline-offset: 5px;
+        }
+
+        /* ==============================
+           ANIMATION
+        ============================== */
+
+        .reveal {
+            opacity: 1;
+            transform: none;
+        }
+
+        .js-ready .reveal {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity .65s ease,
+                        transform .65s ease;
+        }
+
+        .js-ready .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ==============================
+           RESPONSIVENESS
+        ============================== */
+
+        @media (max-width: 900px) {
+
+            .wrapper {
+                width: 92%;
+            }
+
+            .nav-links {
+                gap: 18px;
+            }
+
+            .project-meta,
+            .journey-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+                row-gap: 40px;
+            }
+
+            .decision {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .decision.reverse .decision-copy,
+            .decision.reverse figure {
+                order: initial;
+            }
+
+            .two-column {
+                gap: 25px;
+            }
+
+            .study-section {
+                padding: 65px 0;
+            }
+
+            .process-row {
+                grid-template-columns: 40px 1fr 1.5fr;
+                gap: 15px;
+            }
+
+            .phone-gallery {
+                gap: 18px;
+            }
+        }
+
+        @media (max-width: 600px) {
+
+            .wrapper {
+                width: calc(100% - 36px);
+            }
+
+            .nav-inner {
+                min-height: 64px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .section-navigation {
+                top: 64px;
+            }
+
+            .hero {
+                padding: 35px 0;
+            }
+
+            .back-link {
+                margin-bottom: 35px;
+            }
+
+            .hero-title {
+                font-size: 2.5rem;
+            }
+
+            .hero-description {
+                font-size: .95rem;
+            }
+
+            .project-meta {
+                gap: 24px 15px;
+                padding: 22px 0;
+            }
+
+            .meta-item strong {
+                font-size: 13px;
+            }
+
+            .study-section {
+                padding: 48px 0;
+            }
+
+            .section-title {
+                font-size: 1.9rem;
+            }
+
+            .section-intro,
+            .reading-width p {
+                font-size: .95rem;
+            }
+
+            .objective-grid,
+            .platform-grid,
+            .two-column,
+            .type-showcase,
+            .screen-grid {
+                grid-template-columns: 1fr;
+                gap: 22px;
+            }
+
+            .journey-grid {
+                gap: 35px 20px;
+            }
+
+            .journey-step h3 {
+                font-size: 16px;
+            }
+
+            .journey-step p {
+                font-size: 13px;
+            }
+
+            .palette {
+                grid-template-columns: repeat(3,minmax(0,1fr));
+                gap: 15px;
+            }
+
+            .type-sample {
+                padding: 22px;
+            }
+
+            .decision {
+                padding: 30px 0;
+            }
+
+            .showcase-header {
+                flex-direction: column;
+                gap: 5px;
+            }
+
+            .screen-image {
+                border-radius: 9px;
+            }
+
+            .phone-gallery {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+                gap: 18px;
+            }
+
+            .phone-frame {
+                border-width: 3px;
+                border-radius: 22px;
+            }
+
+            .phone-frame img {
+                border-radius: 15px;
+            }
+
+            .process-row {
+                grid-template-columns: 35px 1fr;
+                gap: 10px;
+            }
+
+            .process-row p {
+                grid-column: 2;
+            }
+
+            .cta-links {
+                flex-direction: column;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            *, *::before, *::after {
+                transition: none !important;
+                animation: none !important;
+            }
+
+            .js-ready .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ==============================
+     NAVBAR
+============================== -->
+
+<nav class="navbar" aria-label="Main navigation">
+    <div class="wrapper nav-inner">
+
+        <a href="index.html" class="logo">AJ</a>
+
+        <div class="nav-links">
+            <a href="index.html#home">Home</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#experience">Experience</a>
+            <a href="index.html#projects" class="gradient-text">
+                Projects
+            </a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+
+        <a class="nav-contact" href="index.html#contact">
+            Let's Connect ↗
+        </a>
+
+    </div>
+</nav>
+
+
+<!-- ==============================
+     HERO
+============================== -->
+
+<header class="hero">
+
+    <div class="wrapper">
+
+        <a href="index.html#projects" class="back-link">
+            ← All Projects
+        </a>
+
+        <div class="eyebrow">
+            Food & Hospitality · Web Experience
+        </div>
+
+        <h1 class="hero-title">
+            Bringing Sri Lankan flavours
+            <span class="gradient-text">
+                to the digital table.
+            </span>
+        </h1>
+
+        <p class="hero-description">
+            Saffron Kitchen & Bar explores how the warmth,
+            richness, and authenticity of Sri Lankan cuisine
+            can be translated into a digital experience.
+            A restaurant website that combines cultural
+            storytelling with a clear path from discovering
+            the brand to exploring its food.
+        </p>
+
+        <div class="project-meta">
+
+            <div class="meta-item">
+                <span>Project</span>
+                <strong>Saffron Kitchen & Bar</strong>
+            </div>
+
+            <div class="meta-item">
+                <span>My Role</span>
+                <strong>UI/UX & Web Designer</strong>
+            </div>
+
+            <div class="meta-item">
+                <span>Platform</span>
+                <strong>Responsive Website</strong>
+            </div>
+
+            <div class="meta-item">
+                <span>Discipline</span>
+                <strong>Design & Development</strong>
+            </div>
+
+        </div>
+
+        <figure>
+            <img
+                src="images/saffron.png"
+                class="screen-image zoomable"
+                alt="Saffron Kitchen and Bar desktop homepage"
+                fetchpriority="high"
+            >
+            <figcaption>
+                Saffron Kitchen & Bar — homepage design.
+                Click the image to explore it in detail.
+            </figcaption>
+        </figure>
+
+    </div>
+
+</header>
+
+
+<!-- ==============================
+     STICKY SECTION NAVIGATION
+============================== -->
+
+<nav class="section-navigation" aria-label="Case study sections">
+
+    <div class="wrapper section-links">
+
+        <a href="#challenge">01 Challenge</a>
+        <a href="#experience">02 Experience</a>
+        <a href="#journey">03 User Journey</a>
+        <a href="#decisions">04 Design Decisions</a>
+        <a href="#visual">05 Visual Identity</a>
+        <a href="#the-work">06 The Work</a>
+        <a href="#responsive">07 Responsive</a>
+        <a href="#development">08 Development</a>
+        <a href="#reflection">09 Reflection</a>
+
+    </div>
+
+</nav>
+
+
+<main class="wrapper">
+
+    <!-- ==============================
+         01 THE CHALLENGE
+    ============================== -->
+
+    <section id="challenge" class="study-section reveal">
+
+        <div class="section-label">
+            <span>01</span> The Challenge
+        </div>
+
+        <h2 class="section-title">
+            More than just an online menu.
+        </h2>
+
+        <div class="reading-width">
+
+            <p>
+                Food is an experience that involves more
+                than taste. It is atmosphere, culture,
+                emotion, and anticipation.
+            </p>
+
+            <p>
+                The challenge was to communicate these
+                qualities through a website while ensuring
+                visitors could still find the information
+                they came for without unnecessary effort.
+            </p>
+
+            <p>
+                Rather than treating the website as a
+                collection of food images, the design brings
+                together restaurant identity, content
+                discovery, and clear customer actions.
+            </p>
+
+        </div>
+
+        <div class="objective-grid">
+
+            <div class="objective">
+
+                <span class="objective-number">01</span>
+
+                <h3>Communicate authenticity</h3>
+
+                <p>
+                    Reflect Sri Lankan culinary culture
+                    through photography, colour, typography,
+                    and visual storytelling.
+                </p>
+
+            </div>
+
+            <div class="objective">
+
+                <span class="objective-number">02</span>
+
+                <h3>Reduce navigation effort</h3>
+
+                <p>
+                    Give visitors straightforward access
+                    to menus, restaurant information,
+                    and ordering entry points.
+                </p>
+
+            </div>
+
+            <div class="objective">
+
+                <span class="objective-number">03</span>
+
+                <h3>Design for different screens</h3>
+
+                <p>
+                    Preserve the character of the brand
+                    while adapting the experience to
+                    desktop and mobile devices.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         02 THE EXPERIENCE
+    ============================== -->
+
+    <section id="experience" class="study-section reveal">
+
+        <div class="section-label">
+            <span>02</span> The Experience
+        </div>
+
+        <h2 class="section-title">
+            One website.
+            Four essential touchpoints.
+        </h2>
+
+        <p class="section-intro">
+            The information architecture follows the
+            primary needs of a restaurant visitor.
+            Each page has a clear purpose within
+            the overall experience.
+        </p>
+
+        <div class="platform-grid">
+
+            <div class="platform-item">
+
+                <span class="small-label">
+                    Discover
+                </span>
+
+                <h3>Homepage</h3>
+
+                <p>
+                    Introduces the restaurant through
+                    an immersive visual experience and
+                    directs visitors toward the menu
+                    and ordering options.
+                </p>
+
+            </div>
+
+            <div class="platform-item">
+
+                <span class="small-label">
+                    Explore
+                </span>
+
+                <h3>Food Menu</h3>
+
+                <p>
+                    Provides a dedicated destination
+                    for exploring the restaurant's
+                    food offerings and considering
+                    dining choices.
+                </p>
+
+            </div>
+
+            <div class="platform-item">
+
+                <span class="small-label">
+                    Connect
+                </span>
+
+                <h3>About Us</h3>
+
+                <p>
+                    Creates space for the restaurant's
+                    story, culinary philosophy, and
+                    cultural identity.
+                </p>
+
+            </div>
+
+            <div class="platform-item">
+
+                <span class="small-label">
+                    Take Action
+                </span>
+
+                <h3>Contact</h3>
+
+                <p>
+                    Offers a dedicated route for customers
+                    seeking restaurant information or
+                    wanting to get in touch.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         03 USER JOURNEY
+    ============================== -->
+
+    <section id="journey" class="study-section reveal">
+
+        <div class="section-label">
+            <span>03</span> User Journey
+        </div>
+
+        <h2 class="section-title">
+            From curiosity to appetite.
+        </h2>
+
+        <p class="section-intro">
+            The intended customer journey moves from
+            initial discovery toward a dining or
+            ordering decision, with minimal
+            navigational complexity.
+        </p>
+
+        <div class="journey-grid">
+
+            <div class="journey-step">
+
+                <span class="journey-number">01</span>
+
+                <h3>Discover</h3>
+
+                <p>
+                    Arrive at the website and understand
+                    the restaurant's identity.
+                </p>
+
+                <span class="journey-screen">
+                    Homepage
+                </span>
+
+            </div>
+
+            <div class="journey-step">
+
+                <span class="journey-number">02</span>
+
+                <h3>Explore</h3>
+
+                <p>
+                    Follow the View Menu action
+                    and explore available food options.
+                </p>
+
+                <span class="journey-screen">
+                    Menu
+                </span>
+
+            </div>
+
+            <div class="journey-step">
+
+                <span class="journey-number">03</span>
+
+                <h3>Decide</h3>
+
+                <p>
+                    Identify preferred food choices
+                    or learn more about the restaurant.
+                </p>
+
+                <span class="journey-screen">
+                    Menu / About
+                </span>
+
+            </div>
+
+            <div class="journey-step">
+
+                <span class="journey-number">04</span>
+
+                <h3>Take action</h3>
+
+                <p>
+                    Continue through the ordering
+                    entry point or contact the restaurant.
+                </p>
+
+                <span class="journey-screen">
+                    Order Now / Contact
+                </span>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         04 DESIGN DECISIONS
+    ============================== -->
+
+    <section id="decisions" class="study-section reveal">
+
+        <div class="section-label">
+            <span>04</span> Design Decisions
+        </div>
+
+        <h2 class="section-title">
+            Every visual choice has a purpose.
+        </h2>
+
+        <p class="section-intro">
+            The design balances expressive restaurant
+            branding with readability, content hierarchy,
+            and straightforward navigation.
+        </p>
+
+
+        <!-- DECISION 01 -->
+
+        <article class="decision">
+
+            <div class="decision-copy">
+
+                <span class="decision-index">01 / Photography</span>
+
+                <h3>
+                    Let the food create the first impression.
+                </h3>
+
+                <p>
+                    Food photography is the central
+                    visual element of the homepage.
+                    It introduces the cuisine before
+                    visitors need to read about it.
+                </p>
+
+                <div class="decision-details">
+
+                    <h4>How the design supports this</h4>
+
+                    <ul>
+                        <li>
+                            <strong>Large-scale photography.</strong>
+                            Food becomes the visual focal point.
+                        </li>
+
+                        <li>
+                            <strong>Warm lighting.</strong>
+                            Creates a rich and inviting mood.
+                        </li>
+
+                        <li>
+                            <strong>Dark overlays.</strong>
+                            Separate text from the background
+                            to support readability.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <figure>
+                <img
+                    src="images/saffron.png"
+                    alt="Food-focused hero section with dark overlays"
+                    class="screen-image zoomable"
+                    loading="lazy"
+                >
+                <figcaption>
+                    The hero composition places food
+                    photography at the centre of the experience.
+                </figcaption>
+            </figure>
+
+        </article>
+
+
+        <!-- DECISION 02 -->
+
+        <article class="decision reverse">
+
+            <div class="decision-copy">
+
+                <span class="decision-index">02 / Navigation</span>
+
+                <h3>
+                    Make the next action obvious.
+                </h3>
+
+                <p>
+                    A visually engaging homepage should
+                    still help customers immediately
+                    understand where to go next.
+                </p>
+
+                <div class="decision-details">
+
+                    <h4>How the design supports this</h4>
+
+                    <ul>
+                        <li>
+                            <strong>Focused navigation.</strong>
+                            Home, Menu, About Us and Contact.
+                        </li>
+
+                        <li>
+                            <strong>Primary action.</strong>
+                            A filled View Menu button provides
+                            a prominent entry point.
+                        </li>
+
+                        <li>
+                            <strong>Secondary action.</strong>
+                            An outlined Order Now button offers
+                            an alternative path.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <figure>
+                <img
+                    src="images/cta.png"
+                    alt="View Menu and Order Now button hierarchy"
+                    class="screen-image zoomable"
+                    loading="lazy"
+                >
+                <figcaption>
+                    Primary and secondary calls to action
+                    establish a clear interaction hierarchy.
+                </figcaption>
+            </figure>
+
+        </article>
+
+
+        <!-- DECISION 03 -->
+
+        <article class="decision">
+
+            <div class="decision-copy">
+
+                <span class="decision-index">03 / Brand identity</span>
+
+                <h3>
+                    Make tradition feel contemporary.
+                </h3>
+
+                <p>
+                    The brand's visual language draws
+                    inspiration from saffron, warm spices,
+                    traditional cookware, and the atmosphere
+                    of a Sri Lankan kitchen.
+                </p>
+
+                <div class="decision-details">
+
+                    <h4>How the design supports this</h4>
+
+                    <ul>
+                        <li>
+                            <strong>Spice-inspired colours.</strong>
+                            Create a connection to the cuisine.
+                        </li>
+
+                        <li>
+                            <strong>Expressive headings.</strong>
+                            Give the restaurant a distinctive
+                            visual personality.
+                        </li>
+
+                        <li>
+                            <strong>Simple body typography.</strong>
+                            Balances decorative elements
+                            with readable information.
+                        </li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <figure>
+                <img
+                    src="images/visualsaf.png"
+                    alt="Saffron Kitchen and Bar visual branding details"
+                    class="screen-image zoomable"
+                    loading="lazy"
+                >
+                <figcaption>
+                    Combining cultural character with
+                    contemporary website aesthetics.
+                </figcaption>
+            </figure>
+
+        </article>
+
+    </section>
+
+
+    <!-- ==============================
+         05 VISUAL IDENTITY
+    ============================== -->
+
+    <section id="visual" class="study-section reveal">
+
+        <div class="section-label">
+            <span>05</span> Visual Identity
+        </div>
+
+        <h2 class="section-title">
+            Inspired by the richness of Sri Lankan spices.
+        </h2>
+
+        <p class="section-intro">
+            Warm golds, deep browns, and cream tones
+            form a visual language intended to evoke
+            authenticity, warmth, and premium hospitality.
+        </p>
+
+        <div class="palette">
+
+            <div class="palette-item">
+                <div class="swatch" style="background:#E9A13B"></div>
+                <strong>Saffron Gold</strong>
+                <span>#E9A13B</span>
+            </div>
+
+            <div class="palette-item">
+                <div class="swatch" style="background:#F68D39"></div>
+                <strong>Spice Orange</strong>
+                <span>#F68D39</span>
+            </div>
+
+            <div class="palette-item">
+                <div class="swatch" style="background:#20160D"></div>
+                <strong>Deep Brown</strong>
+                <span>#20160D</span>
+            </div>
+
+            <div class="palette-item">
+                <div class="swatch" style="background:#F3E3C3"></div>
+                <strong>Warm Cream</strong>
+                <span>#F3E3C3</span>
+            </div>
+
+            <div class="palette-item">
+                <div class="swatch" style="background:#100D09"></div>
+                <strong>Rich Black</strong>
+                <span>#100D09</span>
+            </div>
+
+        </div>
+
+        <div class="type-showcase">
+
+            <div class="type-sample">
+
+                <span class="small-label">
+                    Display Typography
+                </span>
+
+                <div class="display-type">
+                    Saffron<br>Kitchen & Bar
+                </div>
+
+                <p>
+                    A serif-style display treatment that
+                    communicates elegance and culinary heritage.
+                </p>
+
+            </div>
+
+            <div class="type-sample">
+
+                <span class="small-label">
+                    Body Typography
+                </span>
+
+                <div class="body-type">
+                    Authentic flavours.
+                    Timeless traditions.
+                </div>
+
+                <p>
+                    Clean sans-serif styling to support
+                    readability and balance expressive headings.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         06 THE WORK
+    ============================== -->
+
+    <section id="the-work" class="study-section reveal">
+
+        <div class="section-label">
+            <span>06</span> The Work
+        </div>
+
+        <h2 class="section-title">
+            A closer look at the website.
+        </h2>
+
+        <p class="section-intro">
+            The following screens present the design
+            across the key customer touchpoints.
+        </p>
+
+
+        <!-- HOMEPAGE -->
+
+        <article class="showcase">
+
+            <div class="showcase-header">
+
+                <h3>01 — The homepage</h3>
+
+                <span>Desktop experience</span>
+
+            </div>
+
+            <p>
+                An immersive introduction to the restaurant,
+                combining its culinary identity with
+                clear navigation and prominent actions.
+            </p>
+
+            <figure>
+
+                <img
+                    src="images/saffron.png"
+                    alt="Saffron restaurant desktop homepage"
+                    class="screen-image zoomable"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Homepage — brand discovery and
+                    primary customer actions.
+                </figcaption>
+
+            </figure>
+
+        </article>
+
+
+        <!-- FOOD MENU -->
+
+        <article class="showcase">
+
+            <div class="showcase-header">
+
+                <h3>02 — The menu experience</h3>
+
+                <span>Food discovery</span>
+
+            </div>
+
+            <p>
+                A dedicated experience for customers
+                interested in discovering authentic
+                Sri Lankan food and exploring their options.
+            </p>
+
+            <figure>
+
+                <img
+                    src="images/menu.png"
+                    alt="Saffron restaurant food menu page"
+                    class="screen-image zoomable"
+                    loading="lazy"
+                >
+
+                <figcaption>
+                    Menu page — exploring the restaurant's
+                    culinary offerings.
+                </figcaption>
+
+            </figure>
+
+        </article>
+
+
+        <!-- ABOUT AND CONTACT -->
+
+        <div class="screen-grid">
+
+            <article class="showcase">
+
+                <div class="showcase-header">
+                    <h3>03 — About Us</h3>
+                </div>
+
+                <p>
+                    Connecting customers to the
+                    restaurant's story and identity.
+                </p>
+
+                <figure>
+
+                    <img
+                        src="images/about us.png"
+                        alt="Restaurant about us page"
+                        class="screen-image zoomable"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Brand storytelling.
+                    </figcaption>
+
+                </figure>
+
+            </article>
+
+            <article class="showcase">
+
+                <div class="showcase-header">
+                    <h3>04 — Contact</h3>
+                </div>
+
+                <p>
+                    Helping customers find essential
+                    information and get in touch.
+                </p>
+
+                <figure>
+
+                    <img
+                        src="images/contact us.png"
+                        alt="Restaurant contact page"
+                        class="screen-image zoomable"
+                        loading="lazy"
+                    >
+
+                    <figcaption>
+                        Customer communication.
+                    </figcaption>
+
+                </figure>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         07 RESPONSIVE EXPERIENCE
+    ============================== -->
+
+    <section id="responsive" class="study-section reveal">
+
+        <div class="section-label">
+            <span>07</span> Responsive Experience
+        </div>
+
+        <h2 class="section-title">
+            Good food. Every screen.
+        </h2>
+
+        <p class="section-intro">
+            The mobile experience is intended to
+            retain the restaurant's visual character
+            while prioritising readable content,
+            accessible navigation, and comfortable
+            touch interactions.
+        </p>
+
+        <div class="phone-gallery">
+
+            <figure>
+
+                <div class="phone-frame">
+                    <img
+                        src="images/mobhero.jpeg"
+                        alt="Mobile homepage design"
+                        class="zoomable"
+                        loading="lazy"
+                    >
+                </div>
+
+                <figcaption>
+                    01 — Homepage
+                </figcaption>
+
+            </figure>
+
+            <figure>
+
+                <div class="phone-frame">
+                    <img
+                        src="images/mobmenu.jpeg"
+                        alt="Mobile food menu design"
+                        class="zoomable"
+                        loading="lazy"
+                    >
+                </div>
+
+                <figcaption>
+                    02 — Menu
+                </figcaption>
+
+            </figure>
+
+            <figure>
+
+                <div class="phone-frame">
+                    <img
+                        src="images/mobcont.jpeg"
+                        alt="Mobile contact page design"
+                        class="zoomable"
+                        loading="lazy"
+                    >
+                </div>
+
+                <figcaption>
+                    03 — Contact
+                </figcaption>
+
+            </figure>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         08 HOW IT WAS BUILT
+    ============================== -->
+
+    <section id="development" class="study-section reveal">
+
+        <div class="section-label">
+            <span>08</span> How It Was Built
+        </div>
+
+        <h2 class="section-title">
+            From visual concept to web experience.
+        </h2>
+
+        <p class="section-intro">
+            The project brings together interface design,
+            brand expression, and frontend implementation.
+        </p>
+
+        <div class="process-row">
+
+            <span class="process-number">01</span>
+
+            <h3>Visual direction</h3>
+
+            <p>
+                Defining a warm, food-focused aesthetic
+                through photography, typography,
+                colour selection, and composition.
+            </p>
+
+        </div>
+
+        <div class="process-row">
+
+            <span class="process-number">02</span>
+
+            <h3>Interface design</h3>
+
+            <p>
+                Organising content around the customer's
+                primary needs, with emphasis on
+                navigation, hierarchy, and clear calls
+                to action.
+            </p>
+
+        </div>
+
+        <div class="process-row">
+
+            <span class="process-number">03</span>
+
+            <h3>Frontend implementation</h3>
+
+            <p>
+                Translating the interface into a website
+                with structured content, reusable visual
+                elements, and responsive layout principles.
+            </p>
+
+        </div>
+
+        <div class="process-row">
+
+            <span class="process-number">04</span>
+
+            <h3>Refinement</h3>
+
+            <p>
+                Reviewing visual consistency, layout
+                adaptability, and the balance between
+                decorative elements and content readability.
+            </p>
+
+        </div>
+
+        <!-- Add your actual technology stack here -->
+
+        <!--
+        <div class="project-meta">
+
+            <div class="meta-item">
+                <span>Design</span>
+                <strong>Your design tool</strong>
+            </div>
+
+            <div class="meta-item">
+                <span>Frontend</span>
+                <strong>Your frontend stack</strong>
+            </div>
+
+            <div class="meta-item">
+                <span>Development</span>
+                <strong>Your development tools</strong>
+            </div>
+
+            <div class="meta-item">
+                <span>Deployment</span>
+                <strong>Your hosting platform</strong>
+            </div>
+
+        </div>
+        -->
+
+    </section>
+
+
+    <!-- ==============================
+         09 REFLECTION
+    ============================== -->
+
+    <section id="reflection" class="study-section reveal">
+
+        <div class="section-label">
+            <span>09</span> Reflection
+        </div>
+
+        <h2 class="section-title">
+            Designing an experience,
+            not just a website.
+        </h2>
+
+        <div class="two-column">
+
+            <div class="reading-width">
+
+                <h3>Project outcome</h3>
+
+                <p>
+                    The homepage design establishes a
+                    recognisable restaurant identity
+                    through rich food photography,
+                    expressive typography, and
+                    spice-inspired colours.
+                </p>
+
+                <p>
+                    The project demonstrates how a
+                    culturally inspired visual language
+                    can coexist with a focused
+                    digital experience.
+                </p>
+
+            </div>
+
+            <div class="reading-width">
+
+                <h3>What comes next</h3>
+
+                <p>
+                    Future iterations could explore
+                    integrated online ordering,
+                    table reservations, menu filtering,
+                    and customer feedback.
+                </p>
+
+                <p>
+                    Usability testing with potential
+                    customers would help validate
+                    navigation decisions, mobile usability,
+                    and the effectiveness of the website's
+                    primary actions.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         FINAL CTA
+    ============================== -->
+
+    <section class="project-cta reveal">
+
+        <div class="eyebrow">
+            Explore the project
+        </div>
+
+        <h2 class="section-title gradient-text">
+            Authentic flavours.
+            Thoughtful digital experiences.
+        </h2>
+
+        <div class="cta-links">
+
+            <!-- Replace with actual deployment URL -->
+
+            <a
+                href="YOUR_LIVE_WEBSITE_URL"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="primary-btn"
+            >
+                Visit Live Website ↗
+            </a>
+
+            <a
+                href="index.html#projects"
+                class="secondary-btn"
+            >
+                View Other Projects →
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ==============================
+     FOOTER
+============================== -->
+
+<footer class="footer">
+
+    <div class="wrapper footer-inner">
+
+        <div>
+
+            <div class="footer-logo">
+                <span>itsme</span><span class="gradient-text">amaya</span>
+            </div>
+
+            <p>
+                Designed with care, coded with precision.
+            </p>
+
+        </div>
+
+        <p>
+            © 2026 Amaya Jayasekara. All rights reserved.
+        </p>
+
+        <a href="#" class="back-link" style="margin:0">
+            Back to top ↑
+        </a>
+
+    </div>
+
+</footer>
+
+
+<!-- ==============================
+     IMAGE LIGHTBOX
+============================== -->
+
+<dialog class="lightbox" id="imageLightbox" aria-label="Expanded project screenshot">
+
+    <button
+        class="lightbox-close"
+        id="closeLightbox"
+        aria-label="Close image preview"
+    >
+        &times;
+    </button>
+
+    <img id="lightboxImage" src="" alt="">
+
+</dialog>
+
+
+<script>
+
+    /* ==============================
+       IMAGE LIGHTBOX
+    ============================== */
+
+    const lightbox = document.getElementById('imageLightbox');
+    const lightboxImage = document.getElementById('lightboxImage');
+    const closeLightbox = document.getElementById('closeLightbox');
+
+    let previousFocus = null;
+
+    function openImage(image) {
+
+        previousFocus = image;
+
+        lightboxImage.src = image.currentSrc || image.src;
+        lightboxImage.alt = image.alt;
+
+        lightbox.showModal();
+
+        document.body.style.overflow = 'hidden';
+
+        closeLightbox.focus();
+    }
+
+    document.querySelectorAll('.zoomable').forEach(image => {
+
+        image.tabIndex = 0;
+        image.setAttribute('role', 'button');
+        image.setAttribute('aria-label', 'Enlarge: ' + image.alt);
+
+        image.addEventListener('click', () => {
+            openImage(image);
+        });
+
+        image.addEventListener('keydown', event => {
+
+            if (event.key === 'Enter' || event.key === ' ') {
+                event.preventDefault();
+                openImage(image);
+            }
+
+        });
+
+    });
+
+    closeLightbox.addEventListener('click', () => {
+        lightbox.close();
+    });
+
+    lightbox.addEventListener('click', event => {
+
+        if (event.target === lightbox) {
+            lightbox.close();
+        }
+
+    });
+
+    lightbox.addEventListener('close', () => {
+
+        document.body.style.overflow = '';
+
+        if (previousFocus) {
+            previousFocus.focus({ preventScroll: true });
+        }
+
+    });
+
+
+    /* ==============================
+       SCROLL REVEAL
+    ============================== */
+
+    if ('IntersectionObserver' in window) {
+
+        document.documentElement.classList.add('js-ready');
+
+        const revealObserver = new IntersectionObserver(
+            entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+
+                });
+
+            },
+            { threshold: 0.03 }
+        );
+
+        document.querySelectorAll('.reveal').forEach(section => {
+            revealObserver.observe(section);
+        });
+
+    }
+
+
+    /* ==============================
+       ACTIVE SECTION NAVIGATION
+    ============================== */
+
+    const sections = document.querySelectorAll('.study-section');
+    const sectionLinks = document.querySelectorAll('.section-links a');
+
+    function updateActiveSection() {
+
+        let current = '';
+
+        sections.forEach(section => {
+
+            if (section.getBoundingClientRect().top <= 180) {
+                current = section.id;
+            }
+
+        });
+
+        sectionLinks.forEach(link => {
+
+            const isActive =
+                link.getAttribute('href') === '#' + current;
+
+            link.classList.toggle('active', isActive);
+
+            if (isActive) {
+                link.setAttribute('aria-current', 'location');
+            } else {
+                link.removeAttribute('aria-current');
+            }
+
+        });
+
+    }
+
+    window.addEventListener('scroll', updateActiveSection, {
+        passive: true
+    });
+
+    updateActiveSection();
+
+</script>
+
+</body>
+</html>

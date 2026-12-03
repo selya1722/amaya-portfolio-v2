@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amaya Jayasekara | UI/UX Designer & Creative Developer</title>
+  <meta name="description" content="Portfolio of Amaya Jayasekara - UI/UX Designer & Creative Developer crafting human-centered digital experiences.">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/usjp-logo.jpg">
+
+  <!-- Fonts: Inter & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div id="loader" class="loader-overlay">
+    <div class="loader-content">
+      <div class="loader-glow"></div>
+      <div class="loader-badge">AMAYA JAYASEKARA // PORTFOLIO</div>
+      <h1 class="loader-title">BUFFERING...</h1>
+      <div class="loader-bar-track">
+        <div id="loader-bar" class="loader-bar-fill"></div>
+      </div>
+      <div class="loader-stats">
+        <span id="loader-percent">0%</span>
+        <span id="loader-count">0 / 300 FRAMES</span>
+      </div>
+      <p class="loader-tip">LOADING...</p>
+    </div>
+  </div>
+
+  <!-- Ambient Glowing Background Orbs -->
+  <div class="ambient-glow ambient-glow-pink"></div>
+  <div class="ambient-glow ambient-glow-purple"></div>
+  <div class="ambient-glow ambient-glow-blue"></div>
+
+  <!-- =========================================================================
+       NAVIGATION BAR (Home, About, Projects, Contact Only)
+       ========================================================================= -->
+  <header class="navbar">
+    
+<div class="nav-brand">
+  <a href="#home" class="df-brand-pill" aria-label="AJ - Home">
+    <span class="df-pill-monogram">AJ</span>
+  </a>
+</div>
+
+
+    <!-- Strictly 4 Navigation Links -->
+    <nav class="nav-links">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="#contact" class="df-nav-cta">
+        <span>Let's Connect</span>
+        <span class="df-cta-arrow">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- =========================================================================
+       HERO SECTION: SMOOTH SCROLL CANVAS SEQUENCE (300 FRAMES, NATURAL SCROLL)
+       ========================================================================= -->
+  <main class="scroll-animation-track" id="home">
+    <div class="sticky-viewport">
+      <canvas id="animation-canvas"></canvas>
+      <div class="canvas-vignette"></div>
+
+      <!-- Narrative Storytelling Overlays synced with natural scroll -->
+      <div class="narrative-container">
+        
+        <!-- Panel 0: 0% - 22% (Hero Layout matching given reference) -->
+        <section class="narrative-panel df-hero-panel active" data-step="0">
+          <div class="df-badge">
+            <span class="df-star">✦</span>
+            <span class="df-badge-text">UI/UX DESIGNER &amp; CREATIVE TECHNOLOGIST</span>
+          </div>
+
+          <h1 class="df-headline">
+            DESIGNING DIGITAL<br>
+            <span class="df-gradient-line">EXPERIENCES</span>
+          </h1>
+
+          <p class="df-desc">
+            I'm Amaya, a UI/UX designer blending creativity,<br class="df-desc-br">
+            human-centered design, and technology to build<br class="df-desc-br">
+            meaningful digital experiences.
+          </p>
+
+          <div class="df-hero-actions">
+            <a href="#projects" class="df-explore-link">
+              <span>Explore My Work</span>
+              <span class="df-arrow-mini">↓</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Panel 1: 25% - 48% (Design Philosophy - Right Side) -->
+        <section class="narrative-panel" data-step="1">
+          <div class="df-badge">
+            <span class="df-star">✦</span>
+            <span class="df-badge-text">DESIGN PHILOSOPHY</span>
+          </div>
+          <h2 class="df-headline">
+            WHERE EMPATHY<br>
+            <span class="df-gradient-line">MEETS INNOVATION</span>
+          </h2>
+          <p class="df-desc section-desc">
+            Meaningful digital experiences begin with understanding people. I bring together thoughtful user research, purposeful interaction design, and modern technology to build solutions that make a genuine impact.
+          </p>
+          <div class="feature-metrics">
+            <div class="metric-card">
+              <span class="metric-val">1st Place</span>
+              <span class="metric-lbl">ARTEMIA 1.0 Designathon</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val">Top 10</span>
+              <span class="metric-lbl">SLIIT Codefest 2026</span>
+            </div>
+            <div class="metric-card">
+              <span class="metric-val">Certified</span>
+              <span class="metric-lbl">Uxcel Product Designer</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panel 2: 50% - 74% (Purposeful Impact - Left Side) -->
+        <section class="narrative-panel" data-step="2">
+          <div class="df-badge">
+            <span class="df-star">✦</span>
+            <span class="df-badge-text">PURPOSEFUL IMPACT</span>
+          </div>
+          <h2 class="df-headline">
+            REAL PROBLEMS.<br>
+            <span class="df-gradient-line">THOUGHTFUL SOLUTIONS.</span>
+          </h2>
+          <p class="df-desc section-desc">
+            From women's personal safety applications (SheSafe &amp; AuraSafe) to smart agricultural AI diagnosis (AloeGuard) and enterprise SaaS dashboards.
+          </p>
+          <div class="tags-row">
+            <span class="tag-pill">UX Research</span>
+            <span class="tag-pill">UI/UX Design</span>
+            <span class="tag-pill">Figma &amp; Prototyping</span>
+            <span class="tag-pill">Design Systems</span>
+            <span class="tag-pill">React &amp; Frontend</span>
+            <span class="tag-pill">AI &amp; Machine Learning</span>
+          </div>
+        </section>
+
+        <!-- Panel 3: 76% - 98% (Ready to Dive In - Right Side) -->
+        <section class="narrative-panel" data-step="3">
+          <div class="df-badge">
+            <span class="df-star">✦</span>
+            <span class="df-badge-text">READY TO DIVE IN</span>
+          </div>
+          <h2 class="df-headline">
+            STEP INSIDE<br>
+            <span class="df-gradient-line">MY CREATIVE WORLD</span>
+          </h2>
+          <p class="df-desc section-desc">
+            Explore the projects, experiences, and ideas that shape my journey as a designer and aspiring AI Product Engineer.
+          </p>
+          <div class="action-buttons">
+            <a href="#about" class="action-btn-primary">Explore Portfolio ↓</a>
+            <button id="replay-btn" class="action-btn-secondary">Back to Top ↑</button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Oversized Bottom Brand Text: AMAYA with Glowing Lens Flare -->
+      <div class="df-oversized-brand" id="df-hero-brand">
+        <div class="df-brand-title">AMAYA</div>
+        <div class="df-lens-flare">
+          <span class="df-flare-line df-flare-left"></span>
+          <span class="df-flare-spark">✦</span>
+          <span class="df-flare-line df-flare-right"></span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- =========================================================================
+       ABOUT SECTION (Includes About Me, Education, Certifications & Blogs)
+       ========================================================================= -->
+  <section class="content-section" id="about">
+    <div class="container">
+      
+      <!-- Part 1: About Me Overview -->
+      <div class="section-header">
+        <h2 class="section-heading">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtext">Designer-developer bridging the gap between human needs and digital craftsmanship.</p>
+        <div class="heading-divider"></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-wrapper">
+          <div class="about-card-glow"></div>
+          <div class="glass-card about-photo-card">
+            <div class="about-img-box">
+              <img src="images/my1.jpg" alt="Amaya Jayasekara" class="about-img">
+            </div>
+          </div>
+          <div class="intro-video-cta">
+            <a href="https://drive.google.com/drive/folders/1r2khU8gq67_hZMiaGpg8c0WThSjUQG0g?usp=sharing" target="_blank" rel="noopener noreferrer" class="video-pill-btn">
+              <span class="play-pulse">▶</span>
+              <span>Watch My Intro Video</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <h3 class="about-subtitle gradient-text">Design-Driven Developer with a Passion for UX</h3>
+          <p class="about-body">
+            I'm a UX/UI designer with a love for coding - bringing ideas to life through intuitive design and clean development. With a focus on modern aesthetics and seamless user experiences, I craft websites and applications that are not just beautiful, but meaningful and user-centered.
+          </p>
+          <p class="about-body">
+            When I'm not designing or coding, I'm exploring emerging technologies, diving into open-source contributions, or experimenting with creative side projects that challenge the limits of what's possible on the web.
+          </p>
+
+          <div class="stats-row">
+            <div class="glass-card stat-card">
+              <span class="stat-number gradient-text">10+</span>
+              <span class="stat-label">Projects Completed</span>
+            </div>
+            <div class="glass-card stat-card">
+              <span class="stat-number gradient-text">3+</span>
+              <span class="stat-label">Years Experience</span>
+            </div>
+            <div class="glass-card stat-card">
+              <span class="stat-number gradient-text">3.76</span>
+              <span class="stat-label">University GPA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skills Marquee -->
+      <div class="skills-section">
+        <h3 class="skills-heading gradient-text">Technologies & Tools I Work With</h3>
+        <div class="marquee-wrapper">
+          <div class="marquee-track">
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">Tailwind CSS</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">C / C++</span>
+            <span class="skill-pill">HTML / CSS</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Git / GitHub</span>
+            <span class="skill-pill">Miro</span>
+            <span class="skill-pill">MongoDB</span>
+            <span class="skill-pill">Firebase</span>
+            <span class="skill-pill">Framer</span>
+            <span class="skill-pill">Adobe XD</span>
+            <span class="skill-pill">Vercel</span>
+            <span class="skill-pill">Jupyter / Colab</span>
+            <span class="skill-pill">Uizard</span>
+            <span class="skill-pill">ChatGPT / Gemini AI</span>
+            <!-- Duplicate for seamless loop -->
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">React</span>
+            <span class="skill-pill">Tailwind CSS</span>
+            <span class="skill-pill">TypeScript</span>
+            <span class="skill-pill">JavaScript</span>
+            <span class="skill-pill">Python</span>
+            <span class="skill-pill">Java</span>
+            <span class="skill-pill">C / C++</span>
+            <span class="skill-pill">HTML / CSS</span>
+            <span class="skill-pill">Node.js</span>
+            <span class="skill-pill">Git / GitHub</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Part 2: Education (Included under About) -->
+      <div class="sub-section-wrapper" id="education">
+        <div class="sub-section-header">
+          <span class="pill-badge">BACKGROUND & FOUNDATION</span>
+          <h3 class="sub-heading">My <span class="gradient-text">Education</span></h3>
+        </div>
+
+        <div class="education-timeline">
+          
+          <div class="edu-card glass-card">
+            <div class="edu-logo-box">
+              <img src="images/usjp-logo.jpg" alt="USJ Logo" class="edu-logo">
+            </div>
+            <div class="edu-details">
+              <div class="edu-meta">
+                <span class="edu-year">2023 - 2027</span>
+                <span class="edu-gpa">GPA: 3.76 / 4.0</span>
+              </div>
+              <h4 class="edu-degree">Bachelor of Information & Communication Technology</h4>
+              <p class="edu-school">University of Sri Jayewardenepura — Faculty of Technology</p>
+              <div class="edu-activities">
+                <span class="activity-chip">ICT Society Logo Designer</span>
+                <span class="activity-chip">CryptX Event Secretary</span>
+                <span class="activity-chip">J'pura Vikings Content Creation Head</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="edu-card glass-card">
+            <div class="edu-logo-box">
+              <img src="images/devi.png" alt="Devi Balika" class="edu-logo">
+            </div>
+            <div class="edu-details">
+              <div class="edu-meta">
+                <span class="edu-year">2019 - 2021</span>
+                <span class="edu-gpa">2As & B</span>
+              </div>
+              <h4 class="edu-degree">GCE Advanced Level</h4>
+              <p class="edu-school">Devi Balika Vidyalaya, Colombo 08</p>
+              <p class="edu-note">Technology stream with focus on Information & Communication Technology.</p>
+            </div>
+          </div>
+
+         <!-- <div class="edu-card glass-card">
+            <div class="edu-logo-box">
+              <img src="images/OIP.png" alt="Central College" class="edu-logo">
+            </div>
+            <div class="edu-details">
+              <div class="edu-meta">
+                <span class="edu-year">2013 - 2018</span>
+                <span class="edu-gpa">8As & C</span>
+              </div>
+              <h4 class="edu-degree">GCE Ordinary Level</h4>
+              <p class="edu-school">Central College Homagama</p>
+              <p class="edu-note">8 Distinctions (As) and C in English Literature.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>-->
+
+      <!-- Part 3: Certifications & Uxcel Profile (Included under About) -->
+      <div class="sub-section-wrapper" id="certifications">
+        <div class="sub-section-header">
+          <span class="pill-badge">SKILLS VALIDATION</span>
+          <h3 class="sub-heading">Certifications & <span class="gradient-text">Uxcel Profile</span></h3>
+        </div>
+
+        <!-- Uxcel Spotlight -->
+        <div class="uxcel-feature-box glass-card">
+          <div class="uxcel-preview">
+            <img src="images/uxcel.png" alt="Uxcel Certificate" class="uxcel-img">
+          </div>
+          <div class="uxcel-info">
+            <span class="pill-badge">PROFESSIONAL CREDENTIAL</span>
+            <h4 class="uxcel-title">Certified UX/UI Designer</h4>
+            <p class="uxcel-text">
+              Completed <span class="highlight-pink">10+ courses</span> including UX Foundations, Research, Accessibility, and Product Thinking on Uxcel. Constantly leveling up to create designs that feel magical and meaningful.
+            </p>
+            <a href="https://app.uxcel.com/ux/amaya17" target="_blank" rel="noopener noreferrer" class="action-btn-primary">
+              View Uxcel Profile →
+            </a>
+          </div>
+        </div>
+
+        <!-- Certifications Grid -->
+        <div class="certifications-grid">
+          
+          <div class="cert-card glass-card">
+            <img src="images/sliit.jpg" alt="SLIIT" class="cert-img">
+            <div class="cert-details">
+              <h4 class="cert-title">AI/ML Engineer - Stage 1</h4>
+              <p class="cert-issuer">SLIIT • 2025</p>
+              <a href="https://code.sliit.org/certificates/dzmt7qcdyh" target="_blank" rel="noopener noreferrer" class="cert-link">Verify Certificate →</a>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <img src="images/coursera.jpeg" alt="Coursera" class="cert-img">
+            <div class="cert-details">
+              <h4 class="cert-title">Introduction to User Experience Design</h4>
+              <p class="cert-issuer">Georgia Institute of Technology • 2024</p>
+              <a href="https://www.coursera.org/account/accomplishments/verify/5I85LQ4IHNSJ" target="_blank" rel="noopener noreferrer" class="cert-link">Verify Certificate →</a>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <img src="images/udemy.jpg" alt="Udemy" class="cert-img">
+            <div class="cert-details">
+              <h4 class="cert-title">Figma Essential for UI/UX</h4>
+              <p class="cert-issuer">Udemy - Learnify IT • 2024</p>
+              <a href="https://www.udemy.com/certificate/UC-e9756da0-4d06-4bf0-bbdb-0b82780032ef/" target="_blank" rel="noopener noreferrer" class="cert-link">Verify Certificate →</a>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <img src="images/linkedin.jpeg" alt="Microsoft" class="cert-img">
+            <div class="cert-details">
+              <h4 class="cert-title">Generative AI Productivity Skills</h4>
+              <p class="cert-issuer">Microsoft & LinkedIn • 2025</p>
+              <a href="https://linkedin.com/certificate-link" target="_blank" rel="noopener noreferrer" class="cert-link">Verify Certificate →</a>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <img src="images/artemiachamps.jpg" alt="Artemia Champs" class="cert-img">
+            <div class="cert-details">
+              <h4 class="cert-title">Artemia 1.0 Designathon Winner</h4>
+              <p class="cert-issuer">University of Sri Jayewardenepura • 2025</p>
+              <span class="cert-badge">1st Place Award</span>
+            </div>
+          </div>
+
+          <div class="cert-card glass-card">
+            <img src="images/wordpress.png" alt="WordPress" class="cert-img">
+            <div class="cert-details">
+              <h4 class="cert-title">Build a Free Website with WordPress</h4>
+              <p class="cert-issuer">Coursera • 2024</p>
+              <a href="https://www.coursera.org/account/accomplishments/verify/5WVC9VRNAMDR" target="_blank" rel="noopener noreferrer" class="cert-link">Verify Certificate →</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Part 4: Blogs & Articles (Included under About) -->
+      <div class="sub-section-wrapper" id="blog">
+        <div class="sub-section-header">
+          <span class="pill-badge">WRITING & THOUGHTS</span>
+          <h3 class="sub-heading">My <span class="gradient-text">Blogs</span></h3>
+          <p class="sub-desc">Sharing thoughts, design lessons, and creative sparks on Medium</p>
+        </div>
+
+        <div class="blogs-grid">
+          
+          <article class="blog-card glass-card">
+            <div class="blog-img-box">
+              <img src="images/dew.jpg" alt="How I Fell in Love with UX Design" class="blog-img" loading="lazy">
+            </div>
+            <div class="blog-info">
+              <span class="blog-date">October 16, 2025</span>
+              <h4 class="blog-title">How I Fell in Love with UX Design and Found My Voice in Pixels</h4>
+              <p class="blog-desc">How I craft experiences that balance usability and emotion, building designs that connect with real people.</p>
+              <div class="blog-tags">
+                <span class="tag-pill">UX Design</span>
+                <span class="tag-pill">Empathy</span>
+                <span class="tag-pill">User Research</span>
+              </div>
+              <a href="https://medium.com/@dewjayasekara78/how-i-fell-in-love-with-ux-design-and-found-my-voice-in-pixels-dd834821c740" target="_blank" rel="noopener noreferrer" class="action-btn-primary">Read on Medium →</a>
+            </div>
+          </article>
+
+          <article class="blog-card glass-card">
+            <div class="blog-img-box">
+              <img src="images/blog2.png" alt="Designing the Designer" class="blog-img" loading="lazy">
+            </div>
+            <div class="blog-info">
+              <span class="blog-date">October 31, 2025</span>
+              <h4 class="blog-title">Designing the Designer: My Journey to Building a UX Portfolio That Never Feels Done</h4>
+              <p class="blog-desc">Explore my evolving UX journey - how I built, learned, and found inspiration amidst iterations.</p>
+              <div class="blog-tags">
+                <span class="tag-pill">Figma</span>
+                <span class="tag-pill">Portfolio</span>
+                <span class="tag-pill">Case Studies</span>
+              </div>
+              <a href="https://medium.com/@dewjayasekara78/designing-the-designer-my-journey-to-building-a-ux-portfolio-that-never-feels-done-17826b813660" target="_blank" rel="noopener noreferrer" class="action-btn-primary">Read on Medium →</a>
+            </div>
+          </article>
+
+          <article class="blog-card glass-card">
+            <div class="blog-img-box">
+              <img src="images/ai.png" alt="The Future of AI x UX" class="blog-img" loading="lazy">
+            </div>
+            <div class="blog-info">
+              <span class="blog-date">November 02, 2025</span>
+              <h4 class="blog-title">The Future of AI x UX - Designing Intelligently</h4>
+              <p class="blog-desc">Exploring the intersection between artificial intelligence and user experience — the next evolution of design.</p>
+              <div class="blog-tags">
+                <span class="tag-pill">AI</span>
+                <span class="tag-pill">UX</span>
+                <span class="tag-pill">Innovation</span>
+              </div>
+              <a href="https://medium.com/@dewjayasekara78/the-future-of-ai-ux-designing-intelligently-f49346f81538" target="_blank" rel="noopener noreferrer" class="action-btn-primary">Read on Medium →</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       PROJECTS & ACHIEVEMENTS SECTION
+       (Achievements included directly under Projects)
+       ========================================================================= -->
+  <!-- WORK EXPERIENCE -->
+ 
+<!-- WORK EXPERIENCE SECTION -->
+<section class="content-section" id="experience">
+  <div class="container">
+
+    <div class="sub-section-header">
+      <span class="pill-badge">PROFESSIONAL JOURNEY</span>
+
+      <h3 class="sub-heading">
+        Work <span class="gradient-text">Experience</span>
+      </h3>
+    </div>
+
+    <div class="education-timeline">
+
+      <!-- DIALOG AXIATA -->
+      <div class="edu-card glass-card">
+
+        <div class="edu-logo-box">
+          <img
+            src="images/dialog.png"
+            alt="Dialog Axiata PLC"
+            class="edu-logo"
+          >
+        </div>
+
+        <div class="edu-details">
+
+          <div class="edu-meta">
+            <span class="edu-year">Feb 2026 - Nov 2026</span>
+            <span class="edu-gpa">Internship</span>
+          </div>
+
+          <h4 class="edu-degree">UX Designer Intern</h4>
+
+          <p class="edu-school">Dialog Axiata PLC</p>
+
+          <p class="edu-note">
+            Contributed to user-centered digital product
+            experiences through UX design and research.
+          </p>
+
+          <div class="edu-activities">
+            <span class="activity-chip">UX Design</span>
+            <span class="activity-chip">User Research</span>
+            <span class="activity-chip">UI Design</span>
+            <span class="activity-chip">Prototyping</span>
+            <span class="activity-chip">Figma</span>
+          </div>
+
+        </div>
+      </div>
+<!-- IELTS WITH AMY -->
+      <div class="edu-card glass-card">
+
+        <div class="edu-logo-box">
+          <img
+            src="images/amy.jpeg"
+            alt="IELTS with Amy"
+            class="edu-logo"
+          >
+        </div>
+
+        <div class="edu-details">
+
+          <div class="edu-meta">
+            <span class="edu-year">Creative Design</span>
+            <span class="edu-gpa">Freelance</span>
+          </div>
+
+          <h4 class="edu-degree">
+            Freelance Graphic Designer
+          </h4>
+
+          <p class="edu-school">IELTS with Amy</p>
+
+          <p class="edu-note">
+            Designing engaging educational and
+            promotional graphics while maintaining
+            a consistent visual brand identity.
+          </p>
+
+          <div class="edu-activities">
+            <span class="activity-chip">Visual Communication</span>
+            <span class="activity-chip">Educational Content</span>
+            <span class="activity-chip">Social Media Graphics</span>
+          </div>
+
+        </div>
+      </div>
+
+   
+
+ <!-- RY8 STUDIOS -->
+      <div class="edu-card glass-card">
+
+        <div class="edu-logo-box">
+          <img
+            src="images/ry8.jpeg"
+            alt="Ry8 Studios"
+            class="edu-logo"
+          >
+        </div>
+
+        <div class="edu-details">
+
+          <div class="edu-meta">
+            <span class="edu-year">Visual Design</span>
+            <span class="edu-gpa">Contract</span>
+          </div>
+
+          <h4 class="edu-degree">Graphic Designer</h4>
+
+          <p class="edu-school">Ry8 Studios</p>
+
+          <p class="edu-note">
+            Creating brand-aligned visual content,
+            social media graphics, and creative assets
+            for digital marketing.
+          </p>
+
+          <div class="edu-activities">
+            <span class="activity-chip">Graphic Design</span>
+            <span class="activity-chip">Social Media Design</span>
+            <span class="activity-chip">Brand Identity</span>
+            <span class="activity-chip">Digital Marketing</span>
+          </div>
+
+        </div>
+      </div>
+    
+
+      <!-- FAIBAY -->
+      <div class="edu-card glass-card">
+
+        <div class="edu-logo-box">
+          <img
+            src="images/fairbay.png"
+            alt="Fairbay"
+            class="edu-logo"
+          >
+        </div>
+
+        <div class="edu-details">
+
+          <div class="edu-meta">
+            <span class="edu-year">Product Research</span>
+            <span class="edu-gpa">Contract</span>
+          </div>
+
+          <h4 class="edu-degree">Product Researcher</h4>
+
+          <p class="edu-school">Faibay</p>
+
+          <p class="edu-note">
+            Supporting product discovery and research
+            to inform product decisions and identify
+            opportunities for improvement.
+          </p>
+
+          <div class="edu-activities">
+            <span class="activity-chip">Product Research</span>
+            <span class="activity-chip">Product Discovery</span>
+            <span class="activity-chip">Research Analysis</span>
+          </div>
+
+        </div>
+      </div>
+
+  </section>
+      
+<!-- END WORK EXPERIENCE -->
+
+  <section class="content-section alternate-bg" id="projects">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-heading">My <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtext">A showcase of my latest work. Click <strong>View Case Study</strong> to explore deep research, user personas, and journeys inside each project.</p>
+        <div class="heading-divider"></div>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="uiux">UI/UX & Prototyping</button>
+        <button class="filter-btn" data-filter="web">Web Development</button>
+        <button class="filter-btn" data-filter="ai">AI & Machine Learning</button>
+      </div>
+
+      <div class="projects-grid">
+
+
+<!-- Project: Saffron Kitchen & Bar -->
+<article class="project-card glass-card" data-category="web">
+
+  <div class="project-img-box">
+
+    <img
+      src="images/saffron.png"
+      alt="Saffron Kitchen and Bar Restaurant Website"
+      class="project-img"
+      loading="lazy"
+    >
+
+    <div class="project-gradient-overlay"></div>
+
+  </div>
+
+  <div class="project-content">
+
+    <h3 class="project-title">
+      Saffron Kitchen &amp; Bar – Restaurant Website
+    </h3>
+
+    <p class="project-description">
+      A modern restaurant website showcasing authentic 
+      Sri Lankan cuisine through immersive visuals, 
+      elegant typography, intuitive menu navigation, 
+      and a seamless food ordering experience.
+    </p>
+
+    <div class="project-tech-tags">
+      <span class="tech-tag">UI/UX Design</span>
+      <span class="tech-tag">Web Development</span>
+      <span class="tech-tag">Responsive Design</span>
+    </div>
+
+    <div class="project-links-row">
+
+      <a
+        href="https://saffron-restaurant-web.lovable.app/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn-live"
+      >
+        View Live
+      </a>
+<a href="saffron.html" class="btn-case-study">
+  View Case Study
+</a>
+            
+       
+
+    
+
+    </div>
+
+  </div>
+
+</article>
+        <!-- Project: CCC Perks App Redesign -->
+        <article class="project-card glass-card highlight-border" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/coverc.png" alt="CCC Perks Mobile App Redesign" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">CCC Perks - Colombo City Centre App Redesign</h3>
+            <p class="project-description">Reimagining Colombo City Centre's loyalty app into an all-in-one mall companion with instant receipt scanning, 3D floor wayfinding, store offers, and transparent points tracking.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">App Redesign</span>
+              <span class="tech-tag">UX Audit</span>
+            </div>
+            <div class="project-links-row">
+              <a href="ccc-perks.html" class="btn-case-study">View Case Study</a>
+            </div>  
+          </div>
+        </article>
+
+        
+ <!-- Project: PromptFolio Portfolio Website -->
+        <article class="project-card glass-card highlight-border" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/promptfolio-cover.png" alt="PromptFolio Portfolio Website Showcase" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+           <h3 class="project-title">PromptFolio - AI Prompt &amp; Image Gallery</h3>
+            <p class="project-description">A curated collection of AI-generated images paired with ready-to-copy prompts across Cute, Professional, and Cartoon categories so users can recreate and experiment with their own generations.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Web Design</span>
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">AI</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://promptfolio-by-amaya.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn-live">View Live</a>
+              <a href="promptfolio.html" class="btn-case-study">View Case Study</a>
+            </div>
+          </div>
+        </article>
+   
+<!-- Project: Call of Duty Web Redesign -->
+        <article class="project-card glass-card" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/hero1cod.png" alt="Call of Duty Web Redesign Showcase" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Call of Duty - Web Experience Redesign</h3>
+            <p class="project-description">High-contrast dark-mode gaming web redesign covering the main hub, Black Ops 7 edition selector, store, news &amp; patch notes, and Activision sign-in.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">Web Redesign</span>
+              <span class="tech-tag">Gaming UI</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://www.figma.com/design/4g8YIaitp9Eq3g5OLzXds9/COD-website-redesign?node-id=0-1&t=BhMItG2znru03mUk-1" target="_blank" rel="noopener noreferrer" class="btn-live">View Design</a>
+              <a href="cod.html" class="btn-case-study">View Case Study</a>
+            </div>
+          </div>
+        </article>
+
+<!-- Project: BiteMap -->
+        <article class="project-card glass-card highlight-border" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/Frame 9.png" alt="BiteMap Street Food Discovery App" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">BiteMap - Street Food Discovery App</h3>
+            <p class="project-description">A mobile-first, map-driven street food discovery app designed to help hungry users find nearby vendors and decide confidently in seconds.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">UX Research</span>
+              <span class="tech-tag">Design System</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://www.behance.net/amayajayasekara" target="_blank" rel="noopener noreferrer" class="btn-live">Behance</a>
+              <a href="bitemap.html" class="btn-case-study">View Case Study</a>
+            </div>
+          </div>
+        </article>
+
+
+       
+        
+        <!-- Project: Airbnb Mobile UI Case Study -->
+        <article class="project-card glass-card" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/coverair.png" alt="Airbnb Mobile UI Redesign Showcase" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Airbnb - Mobile Travel &amp; Stay Experience</h3>
+            <p class="project-description">Mobile UI case study exploring destination discovery, listing details, trip management, messaging, and traveler profile screens.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">Mobile UI</span>
+              <span class="tech-tag">User Flows</span>
+            </div>
+            <div class="project-links-row">
+              <a href="airbnb.html" class="btn-case-study">View Case Study</a>
+            </div>
+          </div>
+        </article>
+
+          <!-- Project 4: AuraSafe (Designathon Winner) -->
+        <article class="project-card glass-card highlight-border" data-category="uiux">
+          <div class="project-img-box">
+            <div class="winner-ribbon">1st Place Winner</div>
+            <img src="images/auracover.png" alt="AuraSafe Women's Safety App" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">AuraSafe - Smart Safety with Ring Integration</h3>
+            <p class="project-description">Smart women's safety ecosystem with quick-action panic triggers, SOS alerts, and smart ring integration. 1st Place at Artemia 1.0 Designathon.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">FigJam</span>
+              <span class="tech-tag">Designathon Winner</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://www.figma.com/proto/rDpoYLiyumW57abNtUzfch/Team-Valkyries?page-id=0%3A1&node-id=95-1392&p=f&viewport=116%2C240%2C0.04&t=3Tdf1d18TEvQttC4-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=95%3A1392" target="_blank" rel="noopener noreferrer" class="btn-live">View Prototype</a>
+              <button class="btn-case-study" data-study="aurasafe">View More</button>
+            </div>
+          </div>
+        </article>
+
+
+        <!-- Project 8: Pet Care -->
+        <article class="project-card glass-card" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/petcare.png" alt="PetCare App" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Pet Care - Smart Pet Management</h3>
+            <p class="project-description">A modern app for managing your pet's health and well-being with a focus on user-friendly design and seamless functionality.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">Behance</span>
+              <span class="tech-tag">Prototyping</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://www.figma.com/design/Xea2cU1UnkKPcN6uCPkqTL/Amaya-141034---concept-app?node-id=225-248&t=HBE9uOFg9YStsDJt-1" target="_blank" rel="noopener noreferrer" class="btn-live">View Design</a>
+              <a href="pawcare.html" class="btn-case-study">View Case Study</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 1: TechFlow Solutions -->
+        <article class="project-card glass-card" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/tfs.png" alt="TechFlow Solutions" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">TechFlow Solutions - Business Performance Dashboard</h3>
+            <p class="project-description">Smart dashboard for faster decisions with visual KPIs, real-time analytics, and clean operational metrics.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">Behance</span>
+              <span class="tech-tag">Prototyping</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://www.figma.com/proto/vWWKyOBgQSLoOw2IqyZQO3/TFS-dashboard--my-first-?page-id=0%3A1&node-id=21-83&p=f&viewport=420%2C201%2C0.1&t=ccxKPmSJQZ3JmLde-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=21%3A83" target="_blank" rel="noopener noreferrer" class="btn-live">View Live</a>
+              <button class="btn-case-study" data-study="tfs">View Case Study</button>
+            </div>
+          </div>
+        </article>
+
+       <!-- Project 2: SheSafe -->
+      <!--  <article class="project-card glass-card highlight-border" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/she.png" alt="SheSafe Women's Safety App" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">SheSafe - Women's Safety App</h3>
+            <p class="project-description">An empowering safety app designed to provide women with instant alerts, real-time tracking, and peace of mind at their fingertips.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">User Personas</span>
+              <span class="tech-tag">Emergency UX</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://www.figma.com/proto/DvsvEEiWdriVvehnvKkaCW/SheSafe?page-id=0%3A1&node-id=1-2&p=f&viewport=20%2C263%2C0.11&t=8onp5Ljvgmelgd88-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=1%3A2" target="_blank" rel="noopener noreferrer" class="btn-live">View Live</a>
+              <a href="shesafe.html" class="btn-case-study">View Case Study</a>
+            </div>
+          </div>
+        </article>-->
+
+      <!-- Project: AloeGuard -->
+        <article class="project-card glass-card highlight-border" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/aloe.png" alt="AloeGuard Project Showcase" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">AloeGuard - Smart Care &amp; Protection</h3>
+            <p class="project-description">UI/UX case study for AloeGuard focused on clear hierarchy, calm visual cues, and streamlined user flows.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">UI/UX Design</span>
+              <span class="tech-tag">Prototyping</span>
+            </div>
+            <div class="project-links-row">
+              <a href="aloeguard.html" class="btn-case-study">View Case Study</a>
+            </div>
+          </div>
+        </article>
+       
+
+        <!-- Project 5: BCS Solutions Website -->
+        <article class="project-card glass-card" data-category="web">
+          <div class="project-img-box">
+            <img src="images/bcs (2).png" alt="BCS Solutions Security Services" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">BCS Solutions - Security Services Provider Website</h3>
+            <p class="project-description">A modern, fully responsive website designed to showcase professional security solutions and services, emphasizing trust, reliability, and strong client engagement.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">Next.js</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Vercel</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://bcs-solutions.vercel.app" target="_blank" rel="noopener noreferrer" class="btn-live">View Live</a>
+              <a href="https://github.com/selya1722/bcs-solutions" target="_blank" rel="noopener noreferrer" class="btn-more">GitHub Code</a>
+            </div>
+          </div>
+        </article>
+
+      <!-- Project 6: Bloomly SaaS Landing Page -->
+       <!--   <article class="project-card glass-card" data-category="uiux">
+          <div class="project-img-box">
+            <img src="images/bloomy1.png" alt="Bloomly SaaS Landing Page" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">Bloomly - Wellness & Productivity SaaS Landing Page</h3>
+            <p class="project-description">Find your flow with mindful planning, habit tracking, and AI-powered mood journaling — helping you stay productive, peaceful, and in tune with yourself.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Figma</span>
+              <span class="tech-tag">Canva</span>
+              <span class="tech-tag">SaaS Design</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://www.figma.com/proto/bDh0R5OqPSH4eWl6GuyDQ1/Bloomly-Saas?page-id=0%3A1&node-id=20-3163&p=f&viewport=120%2C-89%2C0.18&t=kWoAcVX46EComzBi-1&scaling=scale-down-width&content-scaling=fixed" target="_blank" rel="noopener noreferrer" class="btn-live">View Live</a>
+              <a href="https://www.figma.com/design/bDh0R5OqPSH4eWl6GuyDQ1/Bloomly-Saas?node-id=0-1&t=eaIunvt2ki7TmxPV-1" target="_blank" rel="noopener noreferrer" class="btn-more">Figma Canvas</a>
+            </div>
+          </div>
+        </article>-->
+
+        <!-- Project 7: App Ratings Predictor -->
+      <!-- <article class="project-card glass-card" data-category="ai">
+          <div class="project-img-box">
+            <img src="images/uxml.png" alt="App Ratings Predictor" class="project-img" loading="lazy">
+            <div class="project-gradient-overlay"></div>
+          </div>
+          <div class="project-content">
+            <h3 class="project-title">App Ratings Predictor - Smarter Insights with AI</h3>
+            <p class="project-description">Merging UI/UX analytics with Machine Learning to predict app performance, user sentiment, and uncover UX enhancement opportunities.</p>
+            <div class="project-tech-tags">
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Jupyter Notebook</span>
+              <span class="tech-tag">Machine Learning</span>
+            </div>
+            <div class="project-links-row">
+              <a href="https://www.behance.net/gallery/228959337/App-Ratings-Predictor-Merging-UIUX-Insight-with-ML" target="_blank" rel="noopener noreferrer" class="btn-live">Behance Study</a>
+              <a href="https://github.com/selya1722/app-rating-prediction-uxml" target="_blank" rel="noopener noreferrer" class="btn-more">GitHub Code</a>
+            </div>
+          </div>
+        </article>-->
+
+</div>
+
+      <!-- Key Achievements (Included directly under Projects) -->
+      <div class="sub-section-wrapper" id="achievements">
+        <div class="sub-section-header">
+          <span class="pill-badge">HONORS & COMPETITIONS</span>
+          <h3 class="sub-heading">Key <span class="gradient-text">Achievements</span></h3>
+        </div>
+
+        <div class="achievements-grid">
+          
+          <div class="achievement-card glass-card clickable-achievement" data-achievement="artemia">
+            <div class="achievement-img-box">
+              <img src="images/my3.jpg" alt="Designathon Winner" class="achievement-img" loading="lazy">
+              <div class="achievement-hover-overlay">
+                <span class="quest-pill">Explore the Path</span>
+              </div>
+            </div>
+            <div class="achievement-info">
+              <span class="pill-badge">DESIGNATHON WINNER</span>
+              <h4 class="achievement-title">1st Place - Artemia 1.0 (2025)</h4>
+              <p class="achievement-desc">Led the winning design for AuraSafe women's safety ecosystem at the prestigious university designathon.</p>
+              <div class="achievement-action-hint">
+                <span class="hint-text">Click to view The Journey →</span>
+              </div>
+            </div>
+          </div>
+          
+
+<!-- ACHIEVEMENT: IX 25 DESIGNATHON -->
+<div class="achievement-card glass-card">
+
+  <div class="achievement-img-box">
+    <img
+      src="images/achievements/designix.jpeg"
+      alt="IX 25 Designathon Top 10 Finalists"
+      class="achievement-img"
+      loading="lazy"
+    >
+  </div>
+
+  <div class="achievement-info">
+
+    <span class="pill-badge">
+      TOP 10 FINALISTS
+    </span>
+
+    <h4 class="achievement-title">
+      IX 25 Designathon
+    </h4>
+
+    <p class="achievement-desc">
+      Selected among the Top 10 finalists at the IX 25
+      Designathon, organized by IIT and its IEEE Student
+      Branch, showcasing collaborative design thinking,
+      creativity, and problem-solving.
+    </p>
+
+  </div>
+</div>
+
+
+<!-- ACHIEVEMENT: SLIIT CODEFEST 2026 -->
+<div class="achievement-card glass-card">
+
+  <div class="achievement-img-box">
+    <img
+      src="images/achievements/codefest.jpeg"
+      alt="SLIIT Codefest 2026 Merit Place"
+      class="achievement-img"
+      loading="lazy"
+    >
+  </div>
+
+  <div class="achievement-info">
+
+    <span class="pill-badge">
+      TOP 10 &amp; MERIT PLACE
+    </span>
+
+    <h4 class="achievement-title">
+      SLIIT Codefest 2026
+    </h4>
+
+    <p class="achievement-desc">
+      Achieved a Top 10 position and secured a Merit
+      Place at SLIIT Codefest 2026 alongside my team,
+      demonstrating innovation, teamwork, and creative
+      problem-solving.
+    </p>
+
+  </div>
+</div>
+
+
+<!-- ACHIEVEMENT: RIVIERA 2026 -->
+<div class="achievement-card glass-card">
+
+  <div class="achievement-img-box">
+    <img
+      src="images/achievements/india.jpeg"
+      alt="Representing Sri Lanka at Riviera 2026, VIT Vellore"
+      class="achievement-img"
+      loading="lazy"
+    >
+  </div>
+
+  <div class="achievement-info">
+
+    <span class="pill-badge">
+      INTERNATIONAL REPRESENTATION
+    </span>
+
+    <h4 class="achievement-title">
+      Riviera '26 - VIT Vellore, India
+    </h4>
+
+    <p class="achievement-desc">
+      Proudly represented Sri Lanka and the University
+      of Sri Jayewardenepura at Riviera '26, the annual
+      festival of Vellore Institute of Technology.
+      Performed at Infusion 8.0, celebrating Sri Lankan
+      culture on an international stage while embracing
+      cross-cultural connections and collaboration.
+    </p>
+
+  </div>
+</div>
+
+          <div class="achievement-card glass-card clickable-achievement" data-achievement="logo">
+            <div class="achievement-img-box">
+              <img src="images/achievements/logoicts.jpg" alt="ICT Society Logo" class="achievement-img" loading="lazy">
+              <div class="achievement-hover-overlay">
+                <span class="quest-pill logo-pill">Reveal</span>
+              </div>
+            </div>
+            <div class="achievement-info">
+              <span class="pill-badge">BRAND IDENTITY</span>
+              <h4 class="achievement-title">Official ICT Society Logo 2024</h4>
+              <p class="achievement-desc">Created the official brand identity for the ICT Society, Faculty of Technology, University of Sri Jayewardenepura.</p>
+              <div class="achievement-action-hint">
+                <span class="hint-text">Click to view Logo Showcase →</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="achievement-card glass-card clickable-achievement" data-achievement="microsoft">
+            <div class="achievement-img-box">
+              <img src="images/achievements/2mq.jpg" alt="Microsoft Champs" class="achievement-img" loading="lazy">
+              <div class="achievement-hover-overlay">
+                <span class="quest-pill">Explore Path</span>
+              </div>
+            </div>
+            <div class="achievement-info">
+              <span class="pill-badge">TECH COMPETITION</span>
+              <h4 class="achievement-title">Microsoft Champs June 2025</h4>
+              <p class="achievement-desc">Represented at Microsoft Sri Lanka, built Azure Custom Vision classifiers, and won the Microsoft Champs Quiz.</p>
+              <div class="achievement-action-hint">
+                <span class="hint-text">Click →</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================================
+       GET IN TOUCH (CONTACT) SECTION
+       ========================================================================= -->
+ 
+<!-- CONTACT SECTION -->
+<section class="content-section" id="contact">
+  <div class="container">
+
+    <div class="section-header">
+      <h2 class="section-heading">
+        Get In <span class="gradient-text">Touch</span>
+      </h2>
+      <p class="section-subtext">
+        Let's collaborate and create something amazing together.
+        I'd love to hear from you!
+      </p>
+      <div class="heading-divider"></div>
+    </div>
+
+    <div class="contact-layout">
+
+      <!-- LEFT COLUMN -->
+      <div class="contact-left">
+
+        <!-- CHIBI CONTACT CARD -->
+        <div class="glass-card chibi-contact-card">
+
+          <h3 class="gradient-text">Let's Connect ♡</h3>
+
+          <p class="chibi-contact-intro">
+            Have a project, opportunity, or just want to say hi?
+            I'd love to hear from you!
+          </p>
+
+          <div class="chibi-social-stage">
+
+            <img
+              src="images/girl.png"
+              alt="Amaya chibi illustration"
+              class="chibi-contact-art"
+            >
+
+
+<!-- SOCIAL BUBBLES -->
+<a href="mailto:dewjayasekara78@gmail.com"
+   class="social-orb orb-email"
+   aria-label="Email Amaya">
+  <i class="fa-solid fa-envelope"></i>
+  <span>Email</span>
+</a>
+
+<a href="https://www.linkedin.com/in/amaya-1722selya/"
+   class="social-orb orb-linkedin"
+   target="_blank" rel="noopener noreferrer"
+   aria-label="LinkedIn">
+  <i class="fa-brands fa-linkedin"></i>
+  <span>LinkedIn</span>
+</a>
+
+<a href="https://app.uxcel.com/ux/amaya17"
+   class="social-orb orb-uxcel"
+   target="_blank" rel="noopener noreferrer"
+   aria-label="UXcel">
+  <span class="uxcel-logo">Ux</span>
+  <span>UXcel</span>
+</a>
+
+<a href="https://github.com/selya1722"
+   class="social-orb orb-github"
+   target="_blank" rel="noopener noreferrer"
+   aria-label="GitHub">
+  <i class="fa-brands fa-github"></i>
+  <span>GitHub</span>
+</a>
+
+<a href="https://www.behance.net/amayajayasekara"
+   class="social-orb orb-behance"
+   target="_blank" rel="noopener noreferrer"
+   aria-label="Behance">
+  <i class="fa-brands fa-behance"></i>
+  <span>Behance</span>
+</a>
+
+
+          </div>
+        </div>
+
+        <!-- AVAILABILITY CARD -->
+        <div class="glass-card availability-card">
+
+          <h3 class="gradient-text">
+            Currently Available For
+          </h3>
+
+          <ul class="availability-list">
+            <li>Full-time UI/UX design opportunities</li>
+            <li>Freelance design &amp; prototyping projects</li>
+            <li>Frontend web development (React/Next.js)</li>
+            <li>Open source and hackathon collaborations</li>
+          </ul>
+
+        </div>
+
+      </div>
+      <!-- END LEFT COLUMN -->
+
+      <!-- RIGHT COLUMN -->
+      <div class="glass-card contact-form-card">
+
+        <h3 class="gradient-text">
+          Send a Direct Message
+        </h3>
+
+        <form id="contactForm">
+
+          <div class="form-group">
+            <label for="contactName">Your Name</label>
+            <input
+              type="text"
+              id="contactName"
+              name="name"
+              placeholder="e.g. Jane Doe"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="contactEmail">Your Email</label>
+            <input
+              type="email"
+              id="contactEmail"
+              name="email"
+              placeholder="e.g. jane@example.com"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input
+              type="text"
+              id="contactSubject"
+              name="subject"
+              placeholder="Project Inquiry / Opportunity"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea
+              id="contactMessage"
+              name="message"
+              rows="6"
+              placeholder="Tell me about your project, idea, or role..."
+              required
+            ></textarea>
+          </div>
+
+          <button
+            type="submit"
+            class="btn btn-primary send-message-btn">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+      <!-- END RIGHT COLUMN -->
+
+    </div>
+    <!-- END CONTACT LAYOUT -->
+
+  </div>
+  <!-- END CONTAINER -->
+</section>
+<!-- END CONTACT SECTION -->
+
+
+  <!-- =========================================================================
+       FOOTER
+       ========================================================================= -->
+  <footer class="footer-section">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-avatar">AJ</span>
+        <span class="footer-title">itsme<span class="gradient-text">amaya</span></span>
+        <p class="footer-sub">Designed with care, coded with precision, inspired by motion.</p>
+      </div>
+
+      <!-- Strictly 4 Footer Links -->
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom-row">
+        <p>© 2026 Amaya Jayasekara. All rights reserved.</p>
+        <button id="back-top-btn" class="back-to-top">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================================
+       INTERACTIVE CASE STUDY MODAL (Opened from Inside Each Project)
+       ========================================================================= -->
+  <div id="case-study-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-container glass-card">
+      <button class="modal-close-btn" id="modal-close-btn" aria-label="Close Case Study">✕</button>
+      <div class="modal-body" id="modal-content-area">
+        <!-- Dynamically injected case study content -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       3D FANTASY MAP & LOGO REVEAL ACHIEVEMENT MODAL
+       ========================================================================= -->
+  <div id="achievement-modal" class="modal-overlay achievement-modal-overlay" aria-hidden="true">
+    <div class="modal-backdrop"></div>
+    <div class="modal-container achievement-modal-container glass-card">
+      <button class="modal-close-btn" id="achieve-close-btn" aria-label="Close Achievement">✕</button>
+      <div class="modal-body" id="achieve-content-area">
+        <!-- Dynamically injected 3D fantasy map or logo reveal -->
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

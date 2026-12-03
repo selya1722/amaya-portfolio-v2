@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CCC Perks App Redesign Case Study | Amaya Jayasekara</title>
+  <meta name="description" content="UI/UX Case Study for the CCC Perks (Colombo City Centre) App Redesign by Amaya Jayasekara.">
+
+  <link rel="icon" type="image/png" href="images/usjp-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glowing Background Orbs -->
+  <div class="ambient-glow ambient-glow-pink"></div>
+  <div class="ambient-glow ambient-glow-purple"></div>
+  <div class="ambient-glow ambient-glow-blue"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <a href="index.html#home" class="df-brand-pill" aria-label="AJ - Home">
+        <span class="df-pill-monogram">AJ</span>
+      </a>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#experience" class="nav-link">Experience</a>
+      <a href="index.html#projects" class="nav-link active">Projects</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="index.html#contact" class="df-nav-cta">
+        <span>Let's Connect</span>
+        <span class="df-cta-arrow">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="case-page-main">
+    <div class="container">
+      <a href="index.html#projects" class="back-projects-link">← Back to Projects</a>
+
+     <!-- Hero Section -->
+      <section class="case-hero-grid">
+        <div>
+          <span class="pill-badge">UI/UX CASE STUDY &amp; APP REDESIGN</span>
+          <h1 class="case-hero-title gradient-text">CCC Perks App Re-design</h1>
+          <p class="section-subtext">
+            Reimagining Colombo City Centre's loyalty experience around two core user jobs: discovering what's in the mall and getting clear, effortless value from membership.
+          </p>
+          <div class="cs-cta-row">
+            <a href="#screen-comparison" class="action-btn-primary">
+              Compare Screens ↓
+            </a>
+            <a href="#redesigned-screens" class="action-btn-secondary">
+              Redesigned Screens
+            </a>
+          </div>
+        </div>
+
+        <div class="ccc-hero-square-wrap">
+          <img src="images/ccccover.png" alt="CCC Perks App Redesign Cover" class="ccc-hero-square-img">
+        </div>
+      </section>
+
+      <!-- Problem Statement & Possible Solution -->
+      <section class="case-section case-two-col">
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text">Problem Statement</h2>
+          <p class="about-body" style="margin-top: 12px;">
+            The Colombo City Centre (CCC) perks app suffered from three compounding issues that undermined its core purpose. The visual design had not kept pace with modern retail app standards, making the interface feel dated and untrustworthy. Navigation was structured around internal mall logic rather than user intent, leaving shoppers unable to reliably discover stores or understand how to earn and redeem rewards. The result was low engagement with the loyalty program, the very feature the app was built to drive.
+          </p>
+        </div>
+
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text">Possible Solution</h2>
+          <p class="about-body" style="margin-top: 12px;">
+            Redesign the app from the ground up around two user jobs: discover what's in the mall and get value from my membership. This meant rethinking the information architecture to surface the directory and rewards features with equal priority, establishing a visual language that matched the premium positioning of CCC, and reducing the friction between earning points and understanding their value.
+          </p>
+        </div>
+      </section>
+
+      <!-- Target Audience & My Role -->
+      <section class="case-section case-two-col">
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text" style="margin-bottom: 12px;">Target Audience</h2>
+          <ul class="bullet-list">
+            <li><strong>Mall regulars</strong> — frequent CCC visitors who shop across multiple categories and want a single place to track their perks.</li>
+            <li><strong>Deal-driven shoppers</strong> — users motivated primarily by offers, discounts, and loyalty rewards.</li>
+            <li><strong>First-time visitors</strong> — people unfamiliar with the mall's layout who need store discovery and floor navigation.</li>
+            <li><strong>Gold &amp; premium members</strong> — existing loyalty card holders expecting a digital experience that reflects their status.</li>
+          </ul>
+        </div>
+
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text" style="margin-bottom: 12px;">My Role</h2>
+          <p class="about-body">
+            I owned the full design process across all phases — from competitive benchmarking and information architecture through wireframing, visual design, and interactive prototyping. All work was completed independently in Figma.
+          </p>
+        </div>
+      </section>
+
+      <!-- Skills Applied -->
+      <section class="case-section">
+        <h2 class="sub-heading gradient-text" style="text-align: center;">Skills Applied</h2>
+        <div class="cs-tools-row" style="justify-content: center; margin-top: 22px;">
+          <span class="skill-pill">UX Research</span>
+          <span class="skill-pill">Design Strategy</span>
+          <span class="skill-pill">Information Architecture</span>
+          <span class="skill-pill">Empathy Mapping</span>
+          <span class="skill-pill">Usability Testing</span>
+          <span class="skill-pill">User Flow</span>
+          <span class="skill-pill">Prototyping</span>
+          <span class="skill-pill">Wireframes</span>
+          <span class="skill-pill">Competitive Analysis</span>
+          <span class="skill-pill">Visual Design</span>
+          <span class="skill-pill">User Research</span>
+          <span class="skill-pill">User Persona</span>
+        </div>
+      </section>
+
+      <!-- Design Thinking Process -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Design Thinking Process</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            The project followed a five-stage design thinking approach:
+          </p>
+        </div>
+
+        <div class="ccc-dt-grid">
+          <div class="glass-card ccc-dt-card">
+            <span class="ccc-dt-step">01 // EMPATHIZE</span>
+            <h3>Empathize</h3>
+            <p>Heuristic evaluation of existing app, competitive analysis, and user behaviour assumptions.</p>
+          </div>
+          <div class="glass-card ccc-dt-card">
+            <span class="ccc-dt-step">02 // DEFINE</span>
+            <h3>Define</h3>
+            <p>Problem framing, user personas, empathy mapping, and goal statements.</p>
+          </div>
+          <div class="glass-card ccc-dt-card">
+            <span class="ccc-dt-step">03 // IDEATE</span>
+            <h3>Ideate</h3>
+            <p>User flows, card sorting, and information architecture.</p>
+          </div>
+          <div class="glass-card ccc-dt-card">
+            <span class="ccc-dt-step">04 // DESIGN</span>
+            <h3>Design</h3>
+            <p>Wireframes (lo-fi → hi-fi), component library, and visual system.</p>
+          </div>
+          <div class="glass-card ccc-dt-card">
+            <span class="ccc-dt-step">05 // TEST</span>
+            <h3>Test</h3>
+            <p>Prototype review and self-critique against usability heuristics.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Emphatize Phase: Heuristic Evaluation & Key Insights -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Emphatize Phase</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Heuristic Evaluation of the Existing App against Nielsen's 10 usability heuristics &amp; Key Insights.
+          </p>
+        </div>
+
+        <div class="case-two-col" style="margin-top: 28px;">
+          <div class="glass-card" style="padding: 28px;">
+            <h3 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Heuristic Evaluation</h3>
+            <ul class="bullet-list">
+              <li><strong>Visibility of system status</strong> — reward balance was buried and the point-earning mechanism was unclear.</li>
+              <li><strong>Match between system and real world</strong> — navigation labels reflected internal mall naming conventions, not how users think about shopping.</li>
+              <li><strong>Aesthetic and minimalist design</strong> — the existing UI carried heavy visual noise, inconsistent iconography, and low-contrast typography.</li>
+              <li><strong>Recognition rather than recall</strong> — store discovery required users to already know what they were looking for; browsing by category or floor was not intuitive.</li>
+            </ul>
+          </div>
+
+          <div class="glass-card" style="padding: 28px;">
+            <h3 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Key Insights</h3>
+            <ul class="bullet-list">
+              <li>Users came to the app primarily to check their reward balance or find a specific store — two tasks that required too many taps in the existing flow.</li>
+              <li>The loyalty programme's value proposition was invisible at launch; there was no moment that reinforced the benefit of being a member.</li>
+              <li>The directory was functional but loveless — it communicated information without communicating the mall's character.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Define Phase: User Personas -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Define Phase — User Personas</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Personas representing frequent shoppers, reward seekers, and planned mall visitors.
+          </p>
+        </div>
+
+        <div class="ccc-persona-stack">
+          <!-- Persona 1: Maya Fernando -->
+          <div class="glass-card ccc-persona-layout" style="padding: 24px;">
+            <div class="ccc-persona-sidebar">
+              <div style="text-align: center; margin-bottom: 16px;">
+                <img src="images/tharu.jpg" alt="Maya Fernando" class="bm-persona-avatar-lg">
+                <h3 style="font-size: 1.3rem; font-weight: 700; color: #fff; margin-top: 10px;">Maya Fernando</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">Marketing Executive</p>
+              </div>
+
+              <div class="ccc-persona-meta">
+                <p><strong style="color: #fff;">Age:</strong> 24</p>
+                <p><strong style="color: #fff;">Occupation:</strong> Marketing Executive</p>
+                <p><strong style="color: #fff;">Location:</strong> Colombo 3</p>
+              </div>
+
+              <div style="text-align: left; margin-top: 14px;">
+                <strong style="font-size: 0.82rem; color: var(--secondary-purple-light); font-family: var(--font-mono);">PERSONALITY</strong>
+                <div class="bm-chip-group">
+                  <span class="bm-mini-chip">Efficiency-driven</span>
+                  <span class="bm-mini-chip">Brand-conscious</span>
+                  <span class="bm-mini-chip">Trend-aware</span>
+                </div>
+              </div>
+
+              <div class="ccc-persona-meta">
+                <strong style="display: block; color: var(--primary-pink-light); font-family: var(--font-mono); font-size: 0.8rem; margin-bottom: 4px;">BRIEF STORY</strong>
+                Maya visits CCC two to three times a month, usually after work. She knows the mall well but rarely opens the app because it doesn't tell her anything she doesn't already know. She signed up for the Gold membership six months ago and has never successfully redeemed a reward.
+              </div>
+            </div>
+
+            <div class="ccc-persona-bento-grid">
+              <div class="ccc-persona-bento-card">
+                <h4 class="gradient-text">Goals</h4>
+                <ul class="bullet-list">
+                  <li>Discover new store openings or limited-time offers without having to browse manually.</li>
+                  <li>Redeem points without navigating a confusing process at the till.</li>
+                </ul>
+              </div>
+
+              <div class="ccc-persona-bento-card">
+                <h4 style="color: var(--primary-pink-light);">Frustrations</h4>
+                <ul class="bullet-list warning-list">
+                  <li>Can't find her loyalty balance without three or four taps.</li>
+                  <li>Offer notifications link to a dead screen.</li>
+                </ul>
+              </div>
+
+              <div class="ccc-persona-bento-card">
+                <h4 class="gradient-text">Motivations</h4>
+                <ul class="bullet-list">
+                  <li>Get the most out of her loyalty membership.</li>
+                  <li>Save both time and money while shopping.</li>
+                  <li>Access exclusive rewards and member-only offers.</li>
+                  <li>Enjoy a seamless and convenient digital experience.</li>
+                </ul>
+              </div>
+
+              <div class="ccc-persona-bento-card">
+                <h4 class="gradient-text">Needs</h4>
+                <ul class="bullet-list">
+                  <li>Easy access to loyalty rewards and account information.</li>
+                  <li>Fast reward redemption with minimal effort.</li>
+                  <li>Consistent and reliable in-app navigation.</li>
+                  <li>Recognition for her loyalty through exclusive benefits.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Persona 2: Kavindu Perera -->
+          <div class="glass-card ccc-persona-layout" style="padding: 24px;">
+            <div class="ccc-persona-sidebar">
+              <div style="text-align: center; margin-bottom: 16px;">
+                <img src="images/dinesh.jpg" alt="Kavindu Perera" class="bm-persona-avatar-lg">
+                <h3 style="font-size: 1.3rem; font-weight: 700; color: #fff; margin-top: 10px;">Kavindu Perera</h3>
+                <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">Senior Engineer</p>
+              </div>
+
+              <div class="ccc-persona-meta">
+                <p><strong style="color: #fff;">Age:</strong> 34</p>
+                <p><strong style="color: #fff;">Occupation:</strong> Senior Engineer</p>
+                <p><strong style="color: #fff;">Location:</strong> Colombo</p>
+              </div>
+
+              <div style="text-align: left; margin-top: 14px;">
+                <strong style="font-size: 0.82rem; color: var(--secondary-purple-light); font-family: var(--font-mono);">PERSONALITY</strong>
+                <div class="bm-chip-group">
+                  <span class="bm-mini-chip">Practical</span>
+                  <span class="bm-mini-chip">Goal-focused</span>
+                  <span class="bm-mini-chip">Research-oriented</span>
+                </div>
+              </div>
+
+              <div class="ccc-persona-meta">
+                <strong style="display: block; color: var(--primary-pink-light); font-family: var(--font-mono); font-size: 0.8rem; margin-bottom: 4px;">BRIEF STORY</strong>
+                Kavindu visits CCC occasionally, usually on weekends with his family. He uses apps to plan ahead; he wants to know what's on which floor, what's on offer, and whether it's worth the drive before he leaves home.
+              </div>
+            </div>
+
+            <div class="ccc-persona-bento-grid">
+              <div class="ccc-persona-bento-card">
+                <h4 class="gradient-text">Goals</h4>
+                <ul class="bullet-list">
+                  <li>Find a specific store by category and floor before visiting.</li>
+                  <li>Understand which offers are relevant to him without reading through everything.</li>
+                  <li>Park efficiently and get in and out.</li>
+                </ul>
+              </div>
+
+              <div class="ccc-persona-bento-card">
+                <h4 style="color: var(--primary-pink-light);">Frustrations</h4>
+                <ul class="bullet-list warning-list">
+                  <li>The directory is hard to filter; searching for "fashion on the ground floor" is not possible.</li>
+                  <li>Opening hours and store info are scattered or missing.</li>
+                  <li>No way to save or shortlist stores for a planned visit.</li>
+                </ul>
+              </div>
+
+              <div class="ccc-persona-bento-card">
+                <h4 class="gradient-text">Motivations</h4>
+                <ul class="bullet-list">
+                  <li>Save time while shopping.</li>
+                  <li>Plan visits efficiently.</li>
+                  <li>Get the best value from every trip.</li>
+                </ul>
+              </div>
+
+              <div class="ccc-persona-bento-card">
+                <h4 class="gradient-text">Needs</h4>
+                <ul class="bullet-list">
+                  <li>Quickly find stores using category, brand, or floor filters.</li>
+                  <li>Access accurate store details, opening hours, and promotions in one place.</li>
+                  <li>Plan his visit with an interactive mall map and directions.</li>
+                  <li>Save favorite stores and offers for future visits.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Empathy Map -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Empathy Map</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Capturing how shoppers talk, think, act, and feel around the loyalty app and mall visits.
+          </p>
+        </div>
+
+        <div class="ccc-empathy-grid">
+          <div class="glass-card ccc-subcard" style="padding: 24px;">
+            <h3 class="gradient-text" style="font-size: 1.15rem; margin-bottom: 10px;">Says</h3>
+            <ul class="bullet-list">
+              <li>"I never remember to open the app."</li>
+              <li>"I didn't even know I had enough points to redeem."</li>
+              <li>"Can't I just scan something at the counter?"</li>
+            </ul>
+          </div>
+
+          <div class="glass-card ccc-subcard" style="padding: 24px;">
+            <h3 class="gradient-text" style="font-size: 1.15rem; margin-bottom: 10px;">Thinks</h3>
+            <ul class="bullet-list">
+              <li>The rewards system probably isn't worth the effort.</li>
+              <li>There must be a newer, better mall app.</li>
+              <li>I should check if my points expire.</li>
+            </ul>
+          </div>
+
+          <div class="glass-card ccc-subcard" style="padding: 24px;">
+            <h3 class="gradient-text" style="font-size: 1.15rem; margin-bottom: 10px;">Does</h3>
+            <ul class="bullet-list">
+              <li>Opens the app reactively (when prompted by a notification), checks balance, and closes.</li>
+              <li>Does not explore or browse offers.</li>
+            </ul>
+          </div>
+
+          <div class="glass-card ccc-subcard" style="padding: 24px;">
+            <h3 class="gradient-text" style="font-size: 1.15rem; margin-bottom: 10px;">Feels</h3>
+            <ul class="bullet-list">
+              <li>Mild frustration at not knowing her balance.</li>
+              <li>Indifferent to the app as a whole; occasionally curious when receiving a push notification.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Task Flows -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Task Flows</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Streamlined flows for checking &amp; redeeming points, discovering stores by category, and reviewing transaction history.
+          </p>
+        </div>
+
+        <div class="glass-card ccc-flow-card">
+          <h3 class="gradient-text" style="font-size: 1.05rem;">Flow 1 — Check Balance and Redeem Points</h3>
+          <div class="ccc-flow-steps">
+            <span class="ccc-flow-node">Open app</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Home page of app</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">View reward balance (hero)</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Tap "Scan QR Code"</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">QR displayed</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Scan at counter</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Confirmation</span>
+          </div>
+        </div>
+
+        <div class="glass-card ccc-flow-card">
+          <h3 class="gradient-text" style="font-size: 1.05rem;">Flow 2 — Discover a Store by Category</h3>
+          <div class="ccc-flow-steps">
+            <span class="ccc-flow-node">Open app</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Directory tab</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Select category (e.g., Fashion)</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Browse store list</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Tap store</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">View store detail (hours, location, offers, gallery)</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Navigate / Save</span>
+          </div>
+        </div>
+
+        <div class="glass-card ccc-flow-card">
+          <h3 class="gradient-text" style="font-size: 1.05rem;">Flow 3 — View Transaction History</h3>
+          <div class="ccc-flow-steps">
+            <span class="ccc-flow-node">Open app</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">History tab</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">View transaction list</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Filter by type (Earned / Redeemed)</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">Tap entry</span>
+            <span class="ccc-flow-arrow">→</span>
+            <span class="ccc-flow-node">View detail</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Typography & Colors Used -->
+      <section class="case-section case-two-col">
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text">Typography Used</h2>
+          <p class="about-body" style="margin-top: 8px;">Font: <strong>Inter</strong> across weights for clear hierarchy and readability:</p>
+          <div class="cs-tools-row" style="margin-top: 16px;">
+            <span class="skill-pill" style="font-weight: 300;">Inter Light</span>
+            <span class="skill-pill" style="font-weight: 400;">Inter Regular</span>
+            <span class="skill-pill" style="font-weight: 500;">Inter Medium</span>
+            <span class="skill-pill" style="font-weight: 700;">Inter Bold</span>
+          </div>
+        </div>
+
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text">Colors Used</h2>
+          <p class="about-body" style="margin-top: 8px;">Brand Green, CCC Blue, and Supporting UI surfaces:</p>
+          <div class="bm-swatch-row">
+            <div class="bm-swatch">
+              <span class="bm-swatch-circle" style="background: #008038;"></span>
+              <span>Brand Green</span>
+            </div>
+            <div class="bm-swatch">
+              <span class="bm-swatch-circle" style="background: #0D6EFD;"></span>
+              <span>CCC Blue</span>
+            </div>
+            <div class="bm-swatch">
+              <span class="bm-swatch-circle" style="background: #F4F6F8;"></span>
+              <span>Supporting BG</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screen-by-Screen Comparison: Existing App vs. Redesigned App -->
+      <section class="case-section ccc-plain-section" id="screen-comparison">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Design Comparison: Existing App vs. Redesigned App</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Visual side-by-side comparison pairing existing app screens with the redesigned experience.
+          </p>
+        </div>
+
+        <div class="ccc-plain-list">
+          <!-- Comparison Row 1: Home & Loyalty Balance -->
+          <div>
+            <h3 class="ccc-plain-row-title">01. Home Dashboard &amp; Loyalty Balance</h3>
+            <div class="ccc-plain-pair">
+              <div class="ccc-plain-col">
+                <h4 class="ccc-plain-heading">Existing app</h4>
+                <img src="images/old/Image (19) 1.png" alt="Existing CCC Perks Home Screen" class="ccc-plain-screen">
+                <ul class="ccc-plain-notes">
+                  <li>
+                    <strong>Buried balance &amp; scan actions</strong>
+                    Reward balance required extra navigation and quick scan actions were not immediately surfaced.
+                  </li>
+                </ul>
+              </div>
+              <div class="ccc-plain-col">
+                <h4 class="ccc-plain-heading is-redesigned">Redesigned app</h4>
+                <img src="images/Homec.png" alt="Redesigned CCC Perks Home Screen" class="ccc-plain-screen">
+                <ul class="ccc-plain-notes">
+                  <li>
+                    <strong>Clearer hierarchy &amp; quick scan</strong>
+                    Gold Member card, live points balance (3,750), one-tap Scan Receipt &amp; QR buttons, Car Park pass, and events.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Comparison Row 2: Store Directory & Wayfinding -->
+          <div>
+            <h3 class="ccc-plain-row-title">02. Directory &amp; Floor Wayfinding</h3>
+            <div class="ccc-plain-pair">
+              <div class="ccc-plain-col">
+                <h4 class="ccc-plain-heading">Existing app</h4>
+                <img src="images/old/Image (20) 1.png" alt="Existing CCC Perks Directory Screen" class="ccc-plain-screen">
+                <ul class="ccc-plain-notes">
+                  <li>
+                    <strong>Less intuitive discovery</strong>
+                    Store browsing lacked intuitive category/floor switching and visual spatial context.
+                  </li>
+                </ul>
+              </div>
+              <div class="ccc-plain-col">
+                <h4 class="ccc-plain-heading is-redesigned">Redesigned app</h4>
+                <img src="images/Directory categoryc.png" alt="Redesigned CCC Perks Directory Screen" class="ccc-plain-screen">
+                <ul class="ccc-plain-notes">
+                  <li>
+                    <strong>Category &amp; floor clarity</strong>
+                    Clear Category and Floor Level (LGF–L3, P1) directory paired with an interactive Ground Floor map.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Comparison Row 3: Store Details & Offers -->
+          <div>
+            <h3 class="ccc-plain-row-title">03. Store Details &amp; Offers</h3>
+            <div class="ccc-plain-pair">
+              <div class="ccc-plain-col">
+                <h4 class="ccc-plain-heading">Existing app</h4>
+                <img src="images/old/Image (32) 1.png" alt="Existing CCC Perks Store Details Screen" class="ccc-plain-screen">
+                <ul class="ccc-plain-notes">
+                  <li>
+                    <strong>Fragmented details</strong>
+                    Store information and offers felt fragmented with fewer direct actions for shoppers.
+                  </li>
+                </ul>
+              </div>
+              <div class="ccc-plain-col">
+                <h4 class="ccc-plain-heading is-redesigned">Redesigned app</h4>
+                <img src="images/Store Descriptionc.png" alt="Redesigned CCC Perks Store Details Screen" class="ccc-plain-screen">
+                <ul class="ccc-plain-notes">
+                  <li>
+                    <strong>Actionable store profile</strong>
+                    Complete store profile with live open hours, unit location, payment methods, active offers, gallery, and Navigate/Save actions.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Comparison Row 4: Points & Transaction History -->
+          <div>
+            <h3 class="ccc-plain-row-title">04. Rewards &amp; Transaction History</h3>
+            <div class="ccc-plain-pair">
+              <div class="ccc-plain-col">
+                <h4 class="ccc-plain-heading">Existing app</h4>
+                <img src="images/old/Image (22) 1.png" alt="Existing CCC Perks History Screen" class="ccc-plain-screen">
+                <ul class="ccc-plain-notes">
+                  <li>
+                    <strong>Limited ledger clarity</strong>
+                    Limited clarity around earned points, redemptions, and validity status.
+                  </li>
+                </ul>
+              </div>
+              <div class="ccc-plain-col">
+                <h4 class="ccc-plain-heading is-redesigned">Redesigned app</h4>
+                <img src="images/Historycc.png" alt="Redesigned CCC Perks History Screen" class="ccc-plain-screen">
+                <ul class="ccc-plain-notes">
+                  <li>
+                    <strong>Transparent points history</strong>
+                    Clear reward balance (3,350) with Earned, Used, and Validity tabs and dated point entries.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Re-designed Screens -->
+      <section class="case-section ccc-plain-section" id="redesigned-screens">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Re-designed Screens</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            High-fidelity mobile screens crafted in Figma across onboarding, home, directory, 3D floor map, store details, and points history.
+          </p>
+        </div>
+
+        <div class="ccc-plain-screens-grid">
+          <div class="ccc-plain-screen-item">
+            <img src="images/splashc.png" alt="CCC Perks Splash Screen">
+            <p>01. Splash Screen</p>
+          </div>
+
+          <div class="ccc-plain-screen-item">
+            <img src="images/Onboardingccc.png" alt="CCC Perks Sign In Screen">
+            <p>02. Sign In &amp; Onboarding</p>
+          </div>
+
+          <div class="ccc-plain-screen-item">
+            <img src="images/Homec.png" alt="CCC Perks Home Dashboard">
+            <p>03. Home Dashboard &amp; Perks</p>
+          </div>
+
+          <div class="ccc-plain-screen-item">
+            <img src="images/Directory categoryc.png" alt="CCC Perks Directory by Category">
+            <p>04. Directory — Category View</p>
+          </div>
+
+          <div class="ccc-plain-screen-item">
+            <img src="images/Directory levelc.png" alt="CCC Perks Directory by Floor Level">
+            <p>05. Directory — Floor Level View</p>
+          </div>
+
+          <div class="ccc-plain-screen-item">
+            <img src="images/Storescc.png" alt="CCC Perks Ground Floor Map">
+            <p>06. Ground Floor Map &amp; Offers</p>
+          </div>
+
+          <div class="ccc-plain-screen-item">
+            <img src="images/Store Descriptionc.png" alt="CCC Perks Store Description">
+            <p>07. Store Description &amp; Actions</p>
+          </div>
+
+          <div class="ccc-plain-screen-item">
+            <img src="images/Historycc.png" alt="CCC Perks History Screen">
+            <p>08. Reward Balance &amp; History</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Closing CTA -->
+      <section class="case-section" style="text-align: center;">
+        <h2 class="sub-heading gradient-text">Thank You for Your Time 💕</h2>
+        <p class="section-subtext" style="margin: 12px auto 24px;">
+          Feel free to share your suggestions, feedback, or project inquiries—let's connect!
+        </p>
+        <a href="index.html#contact" class="action-btn-primary">Get in Touch</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-avatar">AJ</span>
+        <span class="footer-title">itsme<span class="gradient-text">amaya</span></span>
+        <p class="footer-sub">Designed with care, coded with precision, inspired by motion.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom-row">
+        <p>© 2026 Amaya Jayasekara. All rights reserved.</p>
+        <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="back-to-top">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

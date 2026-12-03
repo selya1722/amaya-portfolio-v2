@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Airbnb Case Study | Amaya Jayasekara</title>
+  <meta name="description" content="Mobile UI/UX Case Study for Airbnb exploring discovery, listing details, trips, inbox, and profile flows by Amaya Jayasekara.">
+
+  <link rel="icon" type="image/png" href="images/usjp-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+<style>
+
+  /* ===================================
+     AIRBNB CASE STUDY - SCREEN SHOWCASE
+  =================================== */
+
+  /* Remove all outer screen containers */
+
+  .case-screen-card,
+  .case-screen-card:hover {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    padding: 0 !important;
+    transform: none !important;
+    overflow: visible !important;
+    border-radius: 0 !important;
+  }
+
+  .case-screen-card::before,
+  .case-screen-card::after {
+    display: none !important;
+  }
+
+  /* Main screen gallery */
+
+  #ui-screens .case-screens-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 45px 30px;
+    align-items: start;
+    margin-top: 45px;
+  }
+
+  /* Display mobile screens directly */
+
+  .case-screen-card img {
+    display: block;
+    width: 100% !important;
+    max-width: 260px !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    margin: 0 auto;
+    border: none !important;
+    border-radius: 14px;
+    box-shadow: none !important;
+    filter: none !important;
+    transition: transform 0.3s ease;
+  }
+
+  .case-screen-card img:hover {
+    transform: translateY(-5px);
+  }
+
+  /* Screen captions */
+
+  .case-screen-card p {
+    color: #a6b0c3;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.6;
+    text-align: center;
+    max-width: 260px;
+    margin: 18px auto 0 !important;
+    padding: 0 !important;
+  }
+
+  /* ===================================
+     LONG LISTING DETAILS SCREEN
+  =================================== */
+
+  #ui-screens .case-screen-card:nth-child(3) img {
+    width: 100% !important;
+    max-width: 260px !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+
+  /* ===================================
+     HERO SECTION MOBILE SCREENS
+  =================================== */
+
+  .case-hero-grid .cs-screens-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 25px !important;
+  }
+
+  .case-hero-grid .case-screen-card img {
+    width: 100% !important;
+    max-width: 240px !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+
+  /* ===================================
+     TABLET RESPONSIVENESS
+  =================================== */
+
+  @media (max-width: 1024px) {
+
+    #ui-screens .case-screens-grid {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 35px 25px;
+    }
+
+    .case-screen-card img {
+      max-width: 230px !important;
+    }
+
+  }
+
+  /* ===================================
+     MOBILE RESPONSIVENESS
+  =================================== */
+
+  @media (max-width: 600px) {
+
+    #ui-screens .case-screens-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 30px 16px;
+      margin-top: 30px;
+    }
+
+    .case-screen-card img {
+      width: 100% !important;
+      max-width: 100% !important;
+      border-radius: 10px;
+    }
+
+    .case-screen-card p {
+      font-size: 12px;
+      line-height: 1.5;
+      margin-top: 12px !important;
+    }
+
+    .case-hero-grid .cs-screens-grid {
+      gap: 16px !important;
+    }
+
+    .case-screen-card img:hover {
+      transform: none;
+    }
+
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .case-screen-card img {
+      transition: none;
+    }
+
+    .case-screen-card img:hover {
+      transform: none;
+    }
+    /* Scrollable long mobile screen */
+  }
+.scrollable-screen {
+  width: 100%;
+  max-width: 260px;
+  aspect-ratio: 9 / 20;
+  margin: 0 auto;
+
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  background: transparent;
+  border: none;
+  border-radius: 14px;
+  box-shadow: none;
+  padding: 0;
+
+  scrollbar-width: none;
+  overscroll-behavior-y: contain;
+}
+
+/* Hide scrollbar */
+
+.scrollable-screen::-webkit-scrollbar {
+  display: none;
+}
+
+/* Preserve original screenshot proportions */
+
+#ui-screens .scrollable-screen img {
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  border-radius: 0 !important;
+  margin: 0 !important;
+  transform: none !important;
+}
+
+/* Prevent hover movement inside scrollable screen */
+
+.scrollable-screen img:hover {
+  transform: none !important;
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+  .scrollable-screen {
+    max-width: 100%;
+    border-radius: 10px;
+  }
+}
+  
+
+</style>
+
+</head>
+</head>
+<body>
+
+  <!-- Ambient Glowing Background Orbs -->
+  <div class="ambient-glow ambient-glow-pink"></div>
+  <div class="ambient-glow ambient-glow-purple"></div>
+  <div class="ambient-glow ambient-glow-blue"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <a href="index.html#home" class="df-brand-pill" aria-label="AJ - Home">
+        <span class="df-pill-monogram">AJ</span>
+      </a>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#experience" class="nav-link">Experience</a>
+      <a href="index.html#projects" class="nav-link active">Projects</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="index.html#contact" class="df-nav-cta">
+        <span>Let's Connect</span>
+        <span class="df-cta-arrow">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="case-page-main">
+    <div class="container">
+      <a href="index.html#projects" class="back-projects-link">← Back to Projects</a>
+
+      <!-- Hero Section -->
+      <section class="case-hero-grid">
+        <div>
+          <span class="pill-badge">MOBILE UI CASE STUDY</span>
+          <h1 class="case-hero-title gradient-text">Airbnb: Seamless Discovery to Trip Management</h1>
+          <p class="section-subtext" style="margin-top: 18px;">
+            A mobile interface study covering onboarding, destination browsing, property details, upcoming reservations, host messages, and guest profile management.
+          </p>
+          <div class="cs-cta-row">
+            <a href="#ui-screens" class="action-btn-primary">
+              Explore All 6 Screens ↓
+            </a>
+            <a href="index.html#contact" class="action-btn-secondary">
+              Get in Touch
+            </a>
+          </div>
+        </div>
+
+        <div class="cs-screens-grid" style="margin-top: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
+          <div class="glass-card case-screen-card">
+            <img src="images/Homea.jpg" alt="Airbnb Explore & Homes Screen">
+            <p>Explore &amp; Homes</p>
+          </div>
+          <div class="glass-card case-screen-card">
+            <img src="images/tripsa.png" alt="Airbnb Upcoming Trips Screen">
+            <p>Upcoming Trips</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Overview: Problem & Approach -->
+      <section class="case-section case-two-col">
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text">Design Focus</h2>
+          <p class="about-body" style="margin-top: 12px;">
+            Travelers move between inspiration, comparison, booking logistics, and host communication on a single phone. The interface keeps search, category tabs, trip cards, and bottom navigation clear and consistent across every stage[cite: 15, 16, 17, 18].
+          </p>
+        </div>
+
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text">Key UX Highlights</h2>
+          <p class="about-body" style="margin-top: 12px;">
+            Combines visual destination cards and "Guest favourite" badges on Explore with structured reservation summaries in Trips, clear message threads in Inbox, and quick shortcuts in Profile[cite: 15, 16, 17, 18].
+          </p>
+        </div>
+      </section>
+
+      <!-- Role & Tools -->
+      <section class="case-section case-two-col">
+        <div>
+          <h3 class="about-subtitle gradient-text">My Role</h3>
+          <p class="about-body" style="margin-top: 8px;">UI Designer &amp; Interface Architect</p>
+        </div>
+
+        <div>
+          <h3 class="about-subtitle gradient-text">Tools &amp; Focus Areas</h3>
+          <div class="cs-tools-row" style="margin-top: 12px;">
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">Mobile UI</span>
+            <span class="skill-pill">Navigation Architecture</span>
+            <span class="skill-pill">Card &amp; List Hierarchy</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core User Flows -->
+      <section class="case-section">
+        <h2 class="sub-heading gradient-text" style="text-align: center;">Core Mobile Flows</h2>
+        <div class="cs-goals-grid" style="margin-top: 28px;">
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-compass cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Discover &amp; Compare</h3>
+            <p>Search bar, Homes/Experiences/Services tabs, and regional carousels with pricing and ratings at a glance.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-suitcase-rolling cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Trips &amp; Messaging</h3>
+            <p>Dedicated upcoming stay cards, local activity prompts, and status-clear inbox updates with hosts[cite: 16, 18].</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-user-check cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Profile &amp; Trust</h3>
+            <p>Centralized guest profile with past trips, connections, hosting entry point, and privacy/account controls.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Screens Showcase -->
+      <section class="case-section" id="ui-screens">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Designed Screens</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Six key screens covering entry, discovery, listing inspection, trip tracking, messaging, and profile management[cite: 13, 14, 15, 16, 17, 18].
+          </p>
+        </div>
+
+        <div class="case-screens-grid">
+          <div class="glass-card case-screen-card">
+            <img src="images/Splasha.png" alt="Airbnb Splash Screen">
+            <p>01. Splash &amp; Brand Entry</p>
+          </div>
+
+          <div class="glass-card case-screen-card">
+            <img src="images/Homea.png" alt="Airbnb Explore and Homes Screen">
+            <p>02. Explore, Search &amp; Regional Homes[cite: 15]</p>
+          </div>
+
+         <div class="case-screen-card">
+
+  <div class="scrollable-screen" tabindex="0"
+       aria-label="Scrollable property listing screen">
+
+    <img src="images/descriptiona.png"
+         alt="Airbnb Property Listing Details Screen">
+
+  </div>
+
+  <p>03. Listing Details, Amenities &amp; Map</p>
+
+</div>
+
+          <div class="glass-card case-screen-card">
+            <img src="images/tripsa.png" alt="Airbnb Trips Reservation Screen">
+            <p>04. Upcoming Trips &amp; Local Activities</p>
+          </div>
+
+          <div class="glass-card case-screen-card">
+            <img src="images/inboxa.png" alt="Airbnb Inbox Messages Screen">
+            <p>05. Inbox, Updates &amp; Requests</p>
+          </div>
+
+          <div class="glass-card case-screen-card">
+
+            <div class="scrollable-screen" tabindex="0"
+       aria-label="Scrollable property listing screen">
+            <img src="images/profilea.png" alt="Airbnb Guest Profile Screen">
+             <alt="Airbnb Property Listing Details Screen"></alt>
+        </div>
+
+       <p>06. Guest Profile &amp; Account Settings</p>
+
+  </div>
+           
+          </div>
+        </div>
+      </section>
+
+      <!-- Key Takeaways -->
+      <section class="case-section case-two-col">
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Key Design Takeaways</h2>
+          <ul class="bullet-list">
+            <li>Consistent bottom tab navigation (Explore, Wishlist, Trips, Inbox, Profile) anchors multi-step travel tasks[cite: 15, 16, 17, 18].</li>
+            <li>Pairing visual destination imagery with scannable price, date, and status labels speeds up comparison[cite: 15, 16, 18].</li>
+            <li>Grouping trip history, messages, and account settings clearly reduces cognitive load throughout a trip[cite: 16, 17, 18].</li>
+          </ul>
+        </div>
+
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Next Enhancements</h2>
+          <ul class="bullet-list">
+            <li>Add interactive filter chips and map-view toggle states on the Explore flow[cite: 15].</li>
+            <li>Expand the listing detail view with interactive date-range and guest-count selectors[cite: 14].</li>
+            <li>Prototype quick-reply templates and trip check-in reminders inside Inbox and Trips[cite: 16, 18].</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Closing CTA -->
+      <section class="case-section" style="text-align: center;">
+        <h2 class="sub-heading gradient-text">Let's Collaborate 💕</h2>
+        <p class="section-subtext" style="margin: 12px auto 24px;">
+          Want to discuss mobile UI patterns or collaborate on a product design project? Let's connect.
+        </p>
+        <a href="index.html#contact" class="action-btn-primary">Get in Touch</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-avatar">AJ</span>
+        <span class="footer-title">itsme<span class="gradient-text">amaya</span></span>
+        <p class="footer-sub">Designed with care, coded with precision, inspired by motion.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom-row">
+        <p>© 2026 Amaya Jayasekara. All rights reserved.</p>
+        <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="back-to-top">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

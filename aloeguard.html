@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AloeGuard Case Study | Amaya Jayasekara</title>
+  <meta name="description" content="AloeGuard: AI for healthier Aloe Vera farms — UI/UX Case Study by Amaya Jayasekara.">
+
+  <link rel="icon" type="image/png" href="images/usjp-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glowing Background Orbs -->
+  <div class="ambient-glow ambient-glow-pink"></div>
+  <div class="ambient-glow ambient-glow-purple"></div>
+  <div class="ambient-glow ambient-glow-blue"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <a href="index.html#home" class="df-brand-pill" aria-label="AJ - Home">
+        <span class="df-pill-monogram">AJ</span>
+      </a>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#experience" class="nav-link">Experience</a>
+      <a href="index.html#projects" class="nav-link active">Projects</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="index.html#contact" class="df-nav-cta">
+        <span>Let's Connect</span>
+        <span class="df-cta-arrow">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="case-page-main">
+    <div class="container">
+      <a href="index.html#projects" class="back-projects-link">← Back to Projects</a>
+
+      <!-- HERO -->
+      <section class="case-hero-grid">
+        <div>
+          <span class="pill-badge">UI/UX CASE STUDY &amp; AGRITECH AI</span>
+          <h1 class="case-hero-title gradient-text">AloeGuard: AI for healthier Aloe Vera farms</h1>
+          <p class="section-subtext">
+            An offline-capable mobile app that identifies Aloe Vera leaf diseases, provides actionable treatment steps, and empowers farmers to protect yield.
+          </p>
+          <div class="cs-cta-row">
+            <a href="https://www.behance.net/gallery/230392773/AloeGuard-Mobile-Application/modules/1320664451" target="_blank" rel="noopener noreferrer" class="action-btn-primary">
+              View Behance ↗
+            </a>
+            <a href="#ui-design" class="action-btn-secondary">
+              Prototype &amp; Screens ↓
+            </a>
+          </div>
+        </div>
+
+        <img src="images/MacBookaloe.png" alt="AloeGuard hero" class="case-hero-img">
+      </section>
+
+      <!-- PROJECT OVERVIEW: ROLE / DURATION / TOOLS -->
+      <section class="case-section">
+        <h2 class="sub-heading gradient-text" style="text-align: center;">Project Overview 🌿</h2>
+        <div class="cs-goals-grid">
+          <div class="glass-card cs-goal-card" style="text-align: center;">
+            <h3 class="gradient-text">My Role</h3>
+            <p>UX/UI Designer, Researcher</p>
+          </div>
+          <div class="glass-card cs-goal-card" style="text-align: center;">
+            <h3 class="gradient-text">Duration</h3>
+            <p>8 Weeks (June – August 2025)</p>
+          </div>
+          <div class="glass-card cs-goal-card" style="text-align: center;">
+            <h3 class="gradient-text">Tools</h3>
+            <p>Figma, FigJam, Notion, Framer, Canva</p>
+          </div>
+        </div>
+      </section>
+
+          <!-- PROBLEMS & SOLUTIONS -->
+      <section class="case-section" id="problems-solutions">
+        <div class="aloe-section-header">
+          <h2 class="aloe-section-title">Problems &amp; Solutions</h2>
+          <p class="aloe-section-subtitle">
+            Understanding the real challenges Aloe farmers face and how design thinking + AI can bridge those gaps sustainably.
+          </p>
+        </div>
+
+        <div class="aloe-2x2-grid">
+          <div class="aloe-card">
+            <h3 class="aloe-problem-heading">🌱 Problem 1</h3>
+            <p class="aloe-problem-text">Aloe Vera diseases are hard to identify early.</p>
+            <h4 class="aloe-solution-heading">💡 Solution</h4>
+            <p class="aloe-solution-text">
+              AloeGuard uses AI-powered image recognition to detect common Aloe diseases like Leaf Spot or Soft Rot within seconds.
+            </p>
+          </div>
+
+          <div class="aloe-card">
+            <h3 class="aloe-problem-heading">🌱 Problem 2</h3>
+            <p class="aloe-problem-text">Farmers lack guidance on treatment methods.</p>
+            <h4 class="aloe-solution-heading">💡 Solution</h4>
+            <p class="aloe-solution-text">
+              The app provides step-by-step treatment plans and prevention tips in local languages to empower farmers with knowledge.
+            </p>
+          </div>
+
+          <div class="aloe-card">
+            <h3 class="aloe-problem-heading">🌱 Problem 3</h3>
+            <p class="aloe-problem-text">Limited internet access in rural areas.</p>
+            <h4 class="aloe-solution-heading">💡 Solution</h4>
+            <p class="aloe-solution-text">
+              AloeGuard supports offline mode through TensorFlow Lite, ensuring predictions even without connectivity.
+            </p>
+          </div>
+
+          <div class="aloe-card">
+            <h3 class="aloe-problem-heading">🌱 Problem 4</h3>
+            <p class="aloe-problem-text">Difficulty tracking and monitoring plant health over time.</p>
+            <h4 class="aloe-solution-heading">💡 Solution</h4>
+            <p class="aloe-solution-text">
+              With History and Mapping features, users can log disease reports and visualize trends across regions.
+            </p>
+          </div>
+        </div>
+      </section>
+
+          
+
+      <!-- WHY ALOEGUARD -->
+      <section class="case-section">
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text">Why AloeGuard?</h2>
+          <p class="about-body" style="margin-top: 12px;">
+            Many smallholder farmers lose valuable crop yield because diseases are detected too late, or they receive inconsistent advice. AloeGuard brings an ML model to the farmer's pocket — fast, explainable, and available even offline.
+          </p>
+        </div>
+      </section>
+
+      <!-- USER RESEARCH -->
+      <section class="case-section">
+        <h2 class="sub-heading gradient-text">User Research</h2>
+        <p class="section-subtext" style="margin-top: 10px; max-width: 760px;">
+          Field research prioritized farmer context: device familiarity, connectivity limits, language needs, and the emotional cost of crop loss. Research shaped offline-first ML, local language UI, and microcopy that reduces cognitive load.
+        </p>
+
+        <div class="cs-goals-grid" style="margin-top: 28px;">
+          <div class="glass-card cs-goal-card" style="text-align: center;">
+            <p style="font-size: 2.2rem; font-weight: 800;" class="gradient-text">12+</p>
+            <p style="margin-top: 6px;">Farmers interviewed</p>
+          </div>
+          <div class="glass-card cs-goal-card" style="text-align: center;">
+            <p style="font-size: 2.2rem; font-weight: 800;" class="gradient-text">6 regions</p>
+            <p style="margin-top: 6px;">Field visits</p>
+          </div>
+          <div class="glass-card cs-goal-card" style="text-align: center;">
+            <p style="font-size: 2.2rem; font-weight: 800;" class="gradient-text">120+</p>
+            <p style="margin-top: 6px;">Survey responses</p>
+          </div>
+        </div>
+
+        <div class="glass-card" style="padding: 28px; margin-top: 24px;">
+          <h4 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Key insights</h4>
+          <ul class="bullet-list">
+            <li>Farmers prefer clear visual cues and step-by-step actions over technical explanations.</li>
+            <li>Offline-first model boosts trust — people need diagnoses even when network drops.</li>
+            <li>Local language support (Sinhala/Tamil) increased clarity and adoption in tests.</li>
+          </ul>
+        </div>
+      </section>
+
+ 
+      <!-- EMPATHY MAP -->
+      <section class="case-section" id="empathy-map">
+        <div class="aloe-section-header">
+          <h2 class="aloe-section-title">Empathy Map</h2>
+          <p class="aloe-section-subtitle">
+            An empathy map synthesizes farmer emotions, behaviours, and needs — guiding the product's voice and feature priorities.
+          </p>
+        </div>
+
+        <div class="aloe-2x2-grid">
+          <div class="aloe-card">
+            <h3 class="aloe-empathy-heading">Think &amp; Feel</h3>
+            <ul class="aloe-empathy-list">
+              <li>Worries about losing crop and income</li>
+              <li>Wants reliable guidance, not confusing tech talk</li>
+              <li>Feels anxious when disease spreads quickly</li>
+            </ul>
+          </div>
+
+          <div class="aloe-card">
+            <h3 class="aloe-empathy-heading">See</h3>
+            <ul class="aloe-empathy-list">
+              <li>Other farmers using simple tools and paper notes</li>
+              <li>Extension officers who sometimes arrive late</li>
+              <li>Photos of damaged leaves and symptoms</li>
+            </ul>
+          </div>
+
+          <div class="aloe-card">
+            <h3 class="aloe-empathy-heading">Say &amp; Do</h3>
+            <ul class="aloe-empathy-list">
+              <li>Asks neighbours and family for help</li>
+              <li>Searches for symptoms online if they can</li>
+              <li>Takes photos and saves them on phone</li>
+            </ul>
+          </div>
+
+          <div class="aloe-card">
+            <h3 class="aloe-empathy-heading">Pains &amp; Gains</h3>
+            <ul class="aloe-empathy-list">
+              <li>Pain: unreliable diagnoses, confusing info</li>
+              <li>Pain: weak network coverage in fields</li>
+              <li>Gain: confidence with offline, step-by-step remedies</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- USER JOURNEY -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">User Journey</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            A day-in-the-life flow showing how a farmer uses AloeGuard to detect, treat, and prevent plant disease.
+          </p>
+        </div>
+
+        <div class="glass-card" style="padding: 24px; margin-top: 28px;">
+          <img src="images/journey.png" alt="AloeGuard User Journey Map" style="width: 100%; height: auto; border-radius: 14px; display: block;">
+        </div>
+
+        <div class="cs-goals-grid" style="margin-top: 24px;">
+          <div class="glass-card cs-goal-card">
+            <h4 class="gradient-text">Discover</h4>
+            <p>Farmer notices unhealthy leaf and opens AloeGuard to capture a photo.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <h4 class="gradient-text">Diagnose</h4>
+            <p>Offline ML model predicts disease (e.g., Leaf Spot) with confidence.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <h4 class="gradient-text">Act &amp; Learn</h4>
+            <p>App shows treatment steps, preventive tips, and an easy checklist.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERSONAS -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Personas</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Representative users distilled from field interviews and co-design sessions — empathetic, real, and actionable.
+          </p>
+        </div>
+
+        <div class="glass-card case-persona-card">
+          <div class="case-persona-top">
+            <span class="chronicle-counter" id="persona-counter">PERSONA 1 / 2</span>
+            <div class="quest-nav-group">
+              <button type="button" class="quest-nav-btn" id="prev-persona" aria-label="Previous persona">←</button>
+              <button type="button" class="quest-nav-btn" id="next-persona" aria-label="Next persona">→</button>
+            </div>
+          </div>
+          <div id="persona-display"></div>
+        </div>
+      </section>
+
+      <!-- UI DESIGN & SCREENS -->
+      <section class="case-section" id="ui-design">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">UI Design &amp; Screens</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Organic, clear visual language — large CTAs, clear affordances for photo capture and diagnosis results, and localised microcopy.
+          </p>
+        </div>
+
+        <div class="pawcare-screens-grid">
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 42.png" alt="AloeGuard UI 1">
+            </div>
+            <p>Screen 01</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 43.png" alt="AloeGuard UI 2">
+            </div>
+            <p>Screen 02</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 44.png" alt="AloeGuard UI 3">
+            </div>
+            <p>Screen 03</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 45.png" alt="AloeGuard UI 4">
+            </div>
+            <p>Screen 04</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 46.png" alt="AloeGuard UI 5">
+            </div>
+            <p>Screen 05</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 55.png" alt="AloeGuard UI 6">
+            </div>
+            <p>Screen 06</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 56.png" alt="AloeGuard UI 7">
+            </div>
+            <p>Screen 07</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 57.png" alt="AloeGuard UI 8">
+            </div>
+            <p>Screen 08</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 51.png" alt="AloeGuard UI 9">
+            </div>
+            <p>Screen 09</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 53.png" alt="AloeGuard UI 10">
+            </div>
+            <p>Screen 10</p>
+          </div>
+
+          <div class="glass-card pawcare-screen-card">
+            <div class="screen-scroll-box">
+              <img src="images/screens/Frame 54.png" alt="AloeGuard UI 11">
+            </div>
+            <p>Screen 11</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- USABILITY TESTING & REFINEMENTS -->
+      <section class="case-section">
+        <h2 class="sub-heading gradient-text" style="text-align: center;">Usability Testing &amp; Refinements</h2>
+
+        <div class="glass-card case-two-col" style="padding: 28px; margin-top: 28px;">
+          <div>
+            <h4 class="about-subtitle" style="color: var(--primary-pink-light); margin-bottom: 10px;">Insight</h4>
+            <p class="about-body">
+              Farmers hesitated on confirmation screens — worried about taking the wrong action and losing time.
+            </p>
+          </div>
+          <div>
+            <h4 class="about-subtitle gradient-text" style="margin-bottom: 10px;">Solution</h4>
+            <p class="about-body">
+              Added clear success/failure states, a confidence score explanation, and a short “what to do next” checklist tailored per diagnosis.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- KEY LEARNINGS & FUTURE STEPS -->
+      <section class="case-section case-two-col">
+        <div class="glass-card" style="padding: 28px;">
+          <h3 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Key Learnings</h3>
+          <ul class="bullet-list">
+            <li>Simplicity and local language copy drastically improve trust.</li>
+            <li>Offline ML models empower low-connectivity users.</li>
+            <li>Explainability (confidence + short reasons) reduces AI mistrust.</li>
+          </ul>
+        </div>
+
+        <div class="glass-card" style="padding: 28px;">
+          <h3 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Future Steps</h3>
+          <ul class="bullet-list">
+            <li>Extend the model to more crops and disease types.</li>
+            <li>Add community-shared case studies and field photos for model improvement.</li>
+            <li>Partner with local agro-extension services for verified interventions.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- CONTACT CTA -->
+      <section class="case-section" style="text-align: center;">
+        <h2 class="sub-heading gradient-text">Let's Grow Together 🌱</h2>
+        <p class="section-subtext" style="margin: 12px auto 24px;">
+          Want to collaborate on AloeGuard or try the prototype with farmers? Let's chat — I'd love to bring this to more fields.
+        </p>
+        <a href="mailto:dewjayasekara78@gmail.com" class="action-btn-primary">Get in Touch</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-avatar">AJ</span>
+        <span class="footer-title">itsme<span class="gradient-text">amaya</span></span>
+        <p class="footer-sub">Designed with care, coded with precision, inspired by motion.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom-row">
+        <p>© 2026 Amaya Jayasekara. All rights reserved.</p>
+        <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="back-to-top">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const personas = [
+        {
+          name: "Sunil Perera",
+          age: "45 | Aloe farmer, smallholder (Kurunegala)",
+          quote: "I need to know what's wrong with my plants fast — I can't wait for a technician.",
+          img: "images/farmer.jpeg",
+          goals: [
+            "Get fast disease detection without complicated tech.",
+            "Use offline tools since network is unreliable.",
+            "Understand simple steps to treat plants and save yield."
+          ],
+          painPoints: [
+            "Unclear guidance from agricultural ext. services.",
+            "Limited smartphone familiarity.",
+            "Loss of crops due to late detection."
+          ]
+        },
+        {
+          name: "Tharushi Silva",
+          age: "23 | Agri-student & farm assistant",
+          quote: "I want to learn and help my family — an app that teaches while it shows will be perfect.",
+          img: "images/unigirl.jpg",
+          goals: [
+            "Learn to identify diseases and suggest prevention.",
+            "Trust the app's guidance with easy-to-follow steps.",
+            "Share results with family and extension services."
+          ],
+          painPoints: [
+            "Too much jargon in agritech apps.",
+            "Connectivity issues when out on the field.",
+            "Mistrust of AI if it doesn't explain itself."
+          ]
+        }
+      ];
+
+      let idx = 0;
+      const display = document.getElementById("persona-display");
+      const counter = document.getElementById("persona-counter");
+      const prevBtn = document.getElementById("prev-persona");
+      const nextBtn = document.getElementById("next-persona");
+
+      function render() {
+        const p = personas[idx];
+        if (counter) counter.textContent = `PERSONA ${idx + 1} / ${personas.length}`;
+        if (display) {
+          display.innerHTML = `
+            <div class="case-persona-grid">
+              <div>
+                <p class="persona-quote" style="margin-bottom: 12px;">“${p.quote}”</p>
+                <img src="${p.img}" alt="${p.name}" class="case-persona-photo">
+              </div>
+              <div>
+                <h3 style="font-size: 1.4rem; font-weight: 700; color: #fff;">${p.name}</h3>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 16px;">${p.age}</p>
+                <div class="persona-section">
+                  <h5>Goals</h5>
+                  <ul class="bullet-list">${p.goals.map(g => `<li>${g}</li>`).join("")}</ul>
+                </div>
+                <div class="persona-section" style="margin-top: 14px;">
+                  <h5>Pain Points</h5>
+                  <ul class="bullet-list warning-list">${p.painPoints.map(pt => `<li>${pt}</li>`).join("")}</ul>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+      }
+
+      render();
+      if (prevBtn) prevBtn.addEventListener("click", () => {
+        idx = (idx - 1 + personas.length) % personas.length;
+        render();
+      });
+      if (nextBtn) nextBtn.addEventListener("click", () => {
+        idx = (idx + 1) % personas.length;
+        render();
+      });
+    })();
+  </script>
+</body>
+</html>

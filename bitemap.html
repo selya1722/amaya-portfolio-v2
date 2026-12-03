@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BiteMap Case Study | Amaya Jayasekara</title>
+  <meta name="description" content="UI/UX Case Study for BiteMap - Mobile-first street food discovery app designed by Amaya Jayasekara.">
+
+  <link rel="icon" type="image/png" href="images/usjp-logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Ambient Glowing Background Orbs -->
+  <div class="ambient-glow ambient-glow-pink"></div>
+  <div class="ambient-glow ambient-glow-purple"></div>
+  <div class="ambient-glow ambient-glow-blue"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="nav-brand">
+      <a href="index.html#home" class="df-brand-pill" aria-label="AJ - Home">
+        <span class="df-pill-monogram">AJ</span>
+      </a>
+    </div>
+
+    <nav class="nav-links">
+      <a href="index.html#home" class="nav-link">Home</a>
+      <a href="index.html#about" class="nav-link">About</a>
+      <a href="index.html#experience" class="nav-link">Experience</a>
+      <a href="index.html#projects" class="nav-link active">Projects</a>
+      <a href="index.html#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="index.html#contact" class="df-nav-cta">
+        <span>Let's Connect</span>
+        <span class="df-cta-arrow">↗</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="case-page-main">
+    <div class="container">
+      <a href="index.html#projects" class="back-projects-link">← Back to Projects</a>
+
+      <!-- Hero Section -->
+      <section class="case-hero-grid">
+        <div>
+          <span class="pill-badge">MOBILE UI/UX CASE STUDY</span>
+          <h1 class="case-hero-title gradient-text">BiteMap: Good Food Lives on the Street</h1>
+          <p class="section-subtext" style="margin-top: 18px;">
+            A mobile-first street food discovery app designed to help users quickly find nearby vendors and confidently decide where to eat—without the guesswork.
+          </p>
+          <div class="cs-cta-row">
+            <a href="https://www.behance.net/amayajayasekara" target="_blank" rel="noopener noreferrer" class="action-btn-primary">
+              View Behance ↗
+            </a>
+            <a href="#ui-screens" class="action-btn-secondary">
+              Explore Screens ↓
+            </a>
+          </div>
+        </div>
+
+        <img src="images/Frame 9.png" alt="BiteMap App Screens Showcase" class="case-hero-img">
+      </section>
+
+      <!-- Project Overview -->
+      <section class="case-section">
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text">Project Overview</h2>
+          <p class="about-body" style="margin-top: 12px;">
+            BiteMap is a mobile-first street food discovery app designed to help users quickly find nearby street food vendors and confidently decide where to eat. Unlike traditional food apps that prioritize restaurants and cafés, BiteMap focuses on real-world street food culture—offering fast, location-based discovery with just the right amount of information to make a decision, especially when users are hungry, busy, and on the move.
+          </p>
+        </div>
+      </section>
+
+      <!-- Problem Breakdown & Focused Problem Statement -->
+      <section class="case-section">
+        <h2 class="sub-heading gradient-text" style="text-align: center;">Problem Breakdown &amp; Prioritization</h2>
+
+        <div class="cs-goals-grid" style="margin-top: 28px;">
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-store-slash cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Hard to Discover</h3>
+            <p>Most food apps prioritize restaurants and cafés, leaving street food vendors missing or poorly represented.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-circle-info cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Missing Essentials</h3>
+            <p>Users can't easily find operating hours, price range, or popularity—making it hard to decide quickly.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-person-walking cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Decision Fatigue</h3>
+            <p>Users search while walking or traveling; relying purely on scattered word of mouth leads to missed spots.</p>
+          </div>
+        </div>
+
+        <div class="glass-card" style="padding: 28px; margin-top: 24px;">
+          <h3 class="about-subtitle gradient-text">Focused Problem Statement</h3>
+          <p class="about-body" style="margin-top: 10px;">
+            Helping users quickly discover nearby street food vendors and confidently decide where to eat. Instead of trying to solve everything at once, I prioritized <strong>speed, clarity, and decision-making</strong>—which matter most in real-world street food scenarios.
+          </p>
+
+          <div class="bm-matrix-wrap">
+            <table class="bm-matrix-table">
+              <thead>
+                <tr>
+                  <th>Problem</th>
+                  <th>User Impact</th>
+                  <th>Effort</th>
+                  <th>Priority</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Discover nearby vendors</td>
+                  <td>High</td>
+                  <td>Medium</td>
+                  <td><span class="bm-badge-high">High</span></td>
+                </tr>
+                <tr>
+                  <td>Missing basic info (hours, price)</td>
+                  <td>High</td>
+                  <td>Low</td>
+                  <td><span class="bm-badge-high">High</span></td>
+                </tr>
+                <tr>
+                  <td>Advanced social features</td>
+                  <td>Medium</td>
+                  <td>High</td>
+                  <td>Low</td>
+                </tr>
+                <tr>
+                  <td>Vendor onboarding system</td>
+                  <td>Low</td>
+                  <td>High</td>
+                  <td>Low</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- Role & Tools -->
+      <section class="case-section case-two-col">
+        <div>
+          <h3 class="about-subtitle gradient-text">My Role</h3>
+          <p class="about-body" style="margin-top: 8px;">UI/UX Designer &amp; Product Thinker</p>
+        </div>
+
+        <div>
+          <h3 class="about-subtitle gradient-text">Tools &amp; Methods</h3>
+          <div class="cs-tools-row" style="margin-top: 12px;">
+            <span class="skill-pill">Figma</span>
+            <span class="skill-pill">Laddering Technique</span>
+            <span class="skill-pill">Impact–Effort Matrix</span>
+            <span class="skill-pill">User Flows</span>
+            <span class="skill-pill">Design System</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Project Goals -->
+      <section class="case-section">
+        <h2 class="sub-heading gradient-text" style="text-align: center;">Project Goals</h2>
+        <div class="cs-goals-grid">
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-map-pin cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Easy Discovery</h3>
+            <p>Make street food vendors easily discoverable through a map-first exploration experience.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-bolt cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Faster Decisions</h3>
+            <p>Reduce decision-making time when users are hungry and deciding on the go.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <i class="fa-solid fa-eye cs-goal-icon" aria-hidden="true"></i>
+            <h3 class="gradient-text">Info at a Glance</h3>
+            <p>Provide essential vendor details—open status, price range, distance, and ratings—upfront.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- User Persona: Ayaan Perera -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">User Persona</h2>
+          <p class="section-subtext" style="margin: 10px auto 0;">
+            Representing everyday students and young explorers looking for fast, trustworthy local street food.
+          </p>
+        </div>
+
+        <div class="bm-persona-layout">
+          <!-- Left Sidebar -->
+          <div class="bm-persona-sidebar">
+            <div class="glass-card bm-persona-box" style="text-align: center;">
+              <img src="images/dinesh.jpg" alt="Ayaan Perera" class="bm-persona-avatar-lg">
+              <h3 style="font-size: 1.3rem; font-weight: 700; color: #fff;">Ayaan Perera</h3>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">Undergraduate Student / Part-time Freelancer</p>
+              <div style="text-align: left; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border-glass); font-size: 0.88rem; color: var(--text-muted); line-height: 1.7;">
+                <p><strong style="color: #fff;">Age:</strong> 22</p>
+                <p><strong style="color: #fff;">Marital status:</strong> Single</p>
+                <p><strong style="color: #fff;">Education:</strong> Undergraduate</p>
+              </div>
+            </div>
+
+            <div class="glass-card bm-persona-box">
+              <h4 style="font-size: 1rem; font-weight: 700; color: #fff;">Personality</h4>
+              <div class="bm-chip-group">
+                <span class="bm-mini-chip">Organized</span>
+                <span class="bm-mini-chip">Optimistic</span>
+                <span class="bm-mini-chip">Budget-Conscious</span>
+                <span class="bm-mini-chip">Spontaneous</span>
+              </div>
+            </div>
+
+            <div class="glass-card bm-persona-box">
+              <h4 style="font-size: 1rem; font-weight: 700; color: #fff;">Social Media</h4>
+              <div class="bm-chip-group">
+                <span class="bm-mini-chip"><i class="fa-brands fa-instagram"></i> Instagram</span>
+                <span class="bm-mini-chip"><i class="fa-brands fa-facebook"></i> Facebook</span>
+                <span class="bm-mini-chip"><i class="fa-brands fa-whatsapp"></i> WhatsApp</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Details -->
+          <div class="bm-persona-main">
+            <div class="glass-card bm-persona-box">
+              <blockquote class="persona-quote" style="margin: 0; font-size: 1rem;">
+                “I want to quickly find good street food nearby without guessing if it's worth the stop.”
+              </blockquote>
+            </div>
+
+            <div class="glass-card bm-persona-box">
+              <h4 class="gradient-text" style="font-size: 1.1rem; font-weight: 700; margin-bottom: 8px;">Bio</h4>
+              <p class="about-body">
+                Ayaan is a 22-year-old undergraduate student who loves exploring street food with friends after classes or during late evenings. He often relies on recommendations from social media or friends, but finds it frustrating when places are hard to locate or lack basic information. He values convenience, affordability, and honest reviews when choosing where to eat.
+              </p>
+            </div>
+
+            <div class="bm-persona-two-col">
+              <div class="glass-card bm-persona-box">
+                <h4 class="gradient-text" style="font-size: 1.05rem; font-weight: 700; margin-bottom: 10px;">Goals / Needs</h4>
+                <ul class="bullet-list">
+                  <li>Discover nearby street food vendors quickly.</li>
+                  <li>See ratings, popularity, and price range at a glance.</li>
+                  <li>Save favorite or visited food spots.</li>
+                  <li>Decide fast without overthinking.</li>
+                </ul>
+              </div>
+
+              <div class="glass-card bm-persona-box">
+                <h4 style="color: var(--primary-pink-light); font-size: 1.05rem; font-weight: 700; margin-bottom: 10px;">Pain Points</h4>
+                <ul class="bullet-list warning-list">
+                  <li>Street food vendors not listed on common food apps.</li>
+                  <li>No clear information on operating hours.</li>
+                  <li>Too much effort spent searching instead of eating.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="bm-persona-two-col">
+              <div class="glass-card bm-persona-box">
+                <h4 class="gradient-text" style="font-size: 1.05rem; font-weight: 700; margin-bottom: 10px;">Motivation</h4>
+                <ul class="bullet-list">
+                  <li>Exploring new food spots with friends.</li>
+                  <li>Finding value-for-money meals.</li>
+                  <li>Making confident food choices on the go.</li>
+                  <li>Turning food discovery into a fun experience.</li>
+                </ul>
+              </div>
+
+              <div class="glass-card bm-persona-box">
+                <h4 style="color: var(--primary-pink-light); font-size: 1.05rem; font-weight: 700; margin-bottom: 10px;">Frustration</h4>
+                <ul class="bullet-list warning-list">
+                  <li>Incomplete or outdated vendor information.</li>
+                  <li>Overloaded apps that focus only on restaurants.</li>
+                  <li>Having to rely purely on word of mouth.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ideation & Solution Direction -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Ideation &amp; Solution Direction</h2>
+          <p class="section-subtext" style="margin: 10px auto 28px;">
+            Using the Laddering Technique and user flow mapping, I converged on a map-first discovery model paired with quick vendor preview cards so users can decide within seconds.
+          </p>
+        </div>
+
+        <div class="cs-goals-grid">
+          <div class="glass-card cs-goal-card">
+            <h3 class="gradient-text">Map-First Discovery</h3>
+            <p>Interactive local map showing nearby street food stalls with distance and live open/closed indicators.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <h3 class="gradient-text">Quick Vendor Cards</h3>
+            <p>Glanceable cards highlighting signature items, price tier, popularity tags, and one-tap navigation.</p>
+          </div>
+          <div class="glass-card cs-goal-card">
+            <h3 class="gradient-text">Saved &amp; Visited Spots</h3>
+            <p>Personal food log to bookmark cravings, filter unvisited stalls, and revisit favorite local bites.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Design Language & Component System -->
+      <section class="case-section">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Design Language &amp; UI Kit</h2>
+          <p class="section-subtext" style="margin: 10px auto 28px;">
+            High-contrast dark surfaces paired with energetic lime-volt accents, fresh status greens, and warm food-inspired coral highlights for instant readability outdoors or at night.
+          </p>
+        </div>
+
+        <div class="case-two-col">
+          <div class="glass-card" style="padding: 28px;">
+            <h3 class="about-subtitle gradient-text">App Color Palette</h3>
+            <p class="about-body" style="margin-top: 8px;">Accent, primary, dark surfaces &amp; semantic status colors</p>
+            <div class="bm-swatch-row">
+              <div class="bm-swatch">
+                <span class="bm-swatch-circle" style="background: #121417;"></span>
+                <span>#121417</span>
+              </div>
+              <div class="bm-swatch">
+                <span class="bm-swatch-circle" style="background: #D4FF4D;"></span>
+                <span>#D4FF4D</span>
+              </div>
+              <div class="bm-swatch">
+                <span class="bm-swatch-circle" style="background: #F4F5F6;"></span>
+                <span>#F4F5F6</span>
+              </div>
+              <div class="bm-swatch">
+                <span class="bm-swatch-circle" style="background: #66BB6A;"></span>
+                <span>#66BB6A</span>
+              </div>
+              <div class="bm-swatch">
+                <span class="bm-swatch-circle" style="background: #E05A3A;"></span>
+                <span>#E05A3A</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card" style="padding: 28px;">
+            <h3 class="about-subtitle gradient-text">Typography</h3>
+            <p class="about-body" style="margin-top: 8px;">Clean, legible type hierarchy optimized for quick mobile scanning:</p>
+            <div class="cs-tools-row" style="margin-top: 16px;">
+              <span class="skill-pill" style="font-weight: 400;">Arial Regular</span>
+              <span class="skill-pill" style="font-weight: 500;">Arial Medium</span>
+              <span class="skill-pill" style="font-weight: 600;">Arial SemiBold</span>
+              <span class="skill-pill" style="font-weight: 700;">Arial Bold</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="glass-card" style="padding: 16px; margin-top: 24px;">
+          <img src="images/uikit.png" alt="BiteMap Component Library & Typography Scale" class="case-hero-img">
+        </div>
+      </section>
+
+      <!-- High-Fidelity Screens -->
+      <section class="case-section" id="ui-screens">
+        <div style="text-align: center;">
+          <h2 class="sub-heading gradient-text">Screens</h2>
+          <p class="section-subtext" style="margin: 10px auto 28px;">
+            End-to-end mobile interface spanning onboarding, interactive map discovery, smart filters, vendor menus, and saved food spots.
+          </p>
+        </div>
+
+        <div class="glass-card" style="padding: 16px;">
+          <img src="images/screens.png" alt="BiteMap High-Fidelity Mobile Screens" class="case-hero-img">
+        </div>
+      </section>
+
+      <!-- Key Learnings & Future Improvements -->
+      <section class="case-section case-two-col">
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Key Learnings</h2>
+          <ul class="bullet-list">
+            <li>Map-first experiences reduce decision friction.</li>
+            <li>Showing key info early builds confidence.</li>
+            <li>Less content often leads to better decisions.</li>
+          </ul>
+        </div>
+
+        <div class="glass-card" style="padding: 28px;">
+          <h2 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Future Improvements</h2>
+          <ul class="bullet-list">
+            <li>Crowd indicators (busy / quiet).</li>
+            <li>Time-based suggestions (evening snacks vs. late-night bites).</li>
+            <li>Lightweight community feedback.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Outcome / Closing Reflection -->
+      <section class="case-section">
+        <div class="glass-card" style="padding: 28px; text-align: center;">
+          <h2 class="about-subtitle gradient-text">Design Takeaway</h2>
+          <p class="about-body" style="max-width: 720px; margin: 12px auto 0;">
+            This project focuses on how people actually behave when hungry — not how food apps traditionally present options. By prioritizing speed, clarity, and real-world context, BiteMap turns street food discovery into a confident and frictionless experience.
+          </p>
+        </div>
+      </section>
+
+      <!-- Closing CTA -->
+      <section class="case-section" style="text-align: center;">
+        <h2 class="sub-heading gradient-text">Let's Collaborate 💕</h2>
+        <p class="section-subtext" style="margin: 12px auto 24px;">
+          Would you like to get in touch? Drop me a line—let's share ideas and discuss ways to collaborate!
+        </p>
+        <a href="mailto:dewjayasekara78@gmail.com" class="action-btn-primary">Get in Touch</a>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="brand-avatar">AJ</span>
+        <span class="footer-title">itsme<span class="gradient-text">amaya</span></span>
+        <p class="footer-sub">Designed with care, coded with precision, inspired by motion.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <div class="footer-bottom-row">
+        <p>© 2026 Amaya Jayasekara. All rights reserved.</p>
+        <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="back-to-top">Back to Top ↑</button>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

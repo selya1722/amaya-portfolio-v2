@@ -1259,4 +1259,51 @@
   preloadImages();
   requestAnimationFrame(tick);
 
+  // =========================================
+// MOBILE NAVIGATION TOGGLE
+// =========================================
+
+const navbar = document.querySelector('.navbar');
+const navToggle = document.getElementById('nav-toggle');
+const mobileNavLinks = document.querySelectorAll('.nav-links .nav-link');
+
+if (navbar && navToggle) {
+
+  // Toggle mobile menu
+  navToggle.addEventListener('click', () => {
+    const isOpen = navbar.classList.toggle('menu-open');
+
+    navToggle.setAttribute('aria-expanded', String(isOpen));
+    navToggle.setAttribute(
+      'aria-label',
+      isOpen ? 'Close navigation menu' : 'Open navigation menu'
+    );
+  });
+
+  // Close menu after selecting a navigation link
+  mobileNavLinks.forEach(link => {
+    link.addEventListener('click', () => {
+      navbar.classList.remove('menu-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.setAttribute('aria-label', 'Open navigation menu');
+    });
+  });
+
+  // Close menu when clicking outside
+  document.addEventListener('click', (event) => {
+    if (!navbar.contains(event.target)) {
+      navbar.classList.remove('menu-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.setAttribute('aria-label', 'Open navigation menu');
+    }
+  });
+
+  // Close menu when resizing to desktop
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 768) {
+      navbar.classList.remove('menu-open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+}
 })();

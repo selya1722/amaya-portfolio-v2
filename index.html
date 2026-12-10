@@ -45,32 +45,43 @@
   <!-- =========================================================================
        NAVIGATION BAR (Home, About, Projects, Contact Only)
        ========================================================================= -->
-  <header class="navbar">
-    
-<div class="nav-brand">
-  <a href="#home" class="df-brand-pill" aria-label="AJ - Home">
-    <span class="df-pill-monogram">AJ</span>
-  </a>
-</div>
+ <header class="navbar">
+  <div class="nav-brand">
+    <a href="#home" class="df-brand-pill" aria-label="AJ - Home">
+      <span class="df-pill-monogram">AJ</span>
+    </a>
+  </div>
 
+  <button class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="nav-links">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
 
-    <!-- Strictly 4 Navigation Links -->
-    <nav class="nav-links">
-      <a href="#home" class="nav-link active">Home</a>
-      <a href="#about" class="nav-link">About</a>
-      <a href="#experience" class="nav-link">Experience</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#contact" class="nav-link">Contact</a>
-    </nav>
+  <nav class="nav-links" id="nav-links">
+    <a href="#home" class="nav-link active">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#experience" class="nav-link">Experience</a>
+    <a href="#projects" class="nav-link">Projects</a>
+    <a href="#contact" class="nav-link">Contact</a>
 
-    <div class="nav-actions">
-      <a href="#contact" class="df-nav-cta">
-        <span>Let's Connect</span>
-        <span class="df-cta-arrow">↗</span>
-      </a>
-    </div>
-  </header>
+    <a href="#contact" class="df-nav-cta mobile-nav-cta">
+      <span>Let's Connect</span>
+      <span class="df-cta-arrow">↗</span>
+    </a>
+  </nav>
 
+  <div class="nav-actions desktop-nav-actions">
+    <a href="#contact" class="df-nav-cta">
+      <span>Let's Connect</span>
+      <span class="df-cta-arrow">↗</span>
+    </a>
+  </div>
+</header>
   <!-- =========================================================================
        HERO SECTION: SMOOTH SCROLL CANVAS SEQUENCE (300 FRAMES, NATURAL SCROLL)
        ========================================================================= -->

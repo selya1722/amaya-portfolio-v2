@@ -230,9 +230,41 @@
 }
   
 
+
+  /* Airbnb hero thumbnail — single project-cover image */
+  .airbnb-hero-thumbnail {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .airbnb-hero-thumbnail img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    border-radius: 22px;
+    border: none;
+    box-shadow: none;
+  }
+
+  @media (max-width: 768px) {
+    .airbnb-hero-thumbnail {
+      max-width: 100%;
+      margin-top: 25px;
+    }
+
+    .airbnb-hero-thumbnail img {
+      border-radius: 16px;
+    }
+  }
+
 </style>
 
-</head>
 </head>
 <body>
 
@@ -286,32 +318,29 @@
             </a>
           </div>
         </div>
-
-        <div class="cs-screens-grid" style="margin-top: 0; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
-          <div class="glass-card case-screen-card">
-            <img src="images/Homea.jpg" alt="Airbnb Explore & Homes Screen">
-            <p>Explore &amp; Homes</p>
-          </div>
-          <div class="glass-card case-screen-card">
-            <img src="images/tripsa.png" alt="Airbnb Upcoming Trips Screen">
-            <p>Upcoming Trips</p>
-          </div>
+        <div class="airbnb-hero-thumbnail">
+          <img
+            src="images/airc.png"
+            alt="Airbnb Mobile App Redesign Preview"
+          >
         </div>
       </section>
+
+
 
       <!-- Overview: Problem & Approach -->
       <section class="case-section case-two-col">
         <div class="glass-card" style="padding: 28px;">
           <h2 class="about-subtitle gradient-text">Design Focus</h2>
           <p class="about-body" style="margin-top: 12px;">
-            Travelers move between inspiration, comparison, booking logistics, and host communication on a single phone. The interface keeps search, category tabs, trip cards, and bottom navigation clear and consistent across every stage[cite: 15, 16, 17, 18].
+            Travelers move between inspiration, comparison, booking logistics, and host communication on a single phone. The interface keeps search, category tabs, trip cards, and bottom navigation clear and consistent across every stage.
           </p>
         </div>
 
         <div class="glass-card" style="padding: 28px;">
           <h2 class="about-subtitle gradient-text">Key UX Highlights</h2>
           <p class="about-body" style="margin-top: 12px;">
-            Combines visual destination cards and "Guest favourite" badges on Explore with structured reservation summaries in Trips, clear message threads in Inbox, and quick shortcuts in Profile[cite: 15, 16, 17, 18].
+            Combines visual destination cards and "Guest favourite" badges on Explore with structured reservation summaries in Trips, clear message threads in Inbox, and quick shortcuts in Profile.
           </p>
         </div>
       </section>
@@ -346,7 +375,7 @@
           <div class="glass-card cs-goal-card">
             <i class="fa-solid fa-suitcase-rolling cs-goal-icon" aria-hidden="true"></i>
             <h3 class="gradient-text">Trips &amp; Messaging</h3>
-            <p>Dedicated upcoming stay cards, local activity prompts, and status-clear inbox updates with hosts[cite: 16, 18].</p>
+            <p>Dedicated upcoming stay cards, local activity prompts, and status-clear inbox updates with hosts.</p>
           </div>
           <div class="glass-card cs-goal-card">
             <i class="fa-solid fa-user-check cs-goal-icon" aria-hidden="true"></i>
@@ -361,7 +390,7 @@
         <div style="text-align: center;">
           <h2 class="sub-heading gradient-text">Designed Screens</h2>
           <p class="section-subtext" style="margin: 10px auto 0;">
-            Six key screens covering entry, discovery, listing inspection, trip tracking, messaging, and profile management[cite: 13, 14, 15, 16, 17, 18].
+            Six key screens covering entry, discovery, listing inspection, trip tracking, messaging, and profile management.
           </p>
         </div>
 
@@ -373,7 +402,7 @@
 
           <div class="glass-card case-screen-card">
             <img src="images/Homea.png" alt="Airbnb Explore and Homes Screen">
-            <p>02. Explore, Search &amp; Regional Homes[cite: 15]</p>
+            <p>02. Explore, Search &amp; Regional Home</p>
           </div>
 
          <div class="case-screen-card">
@@ -405,7 +434,6 @@
             <div class="scrollable-screen" tabindex="0"
        aria-label="Scrollable property listing screen">
             <img src="images/profilea.png" alt="Airbnb Guest Profile Screen">
-             <alt="Airbnb Property Listing Details Screen"></alt>
         </div>
 
        <p>06. Guest Profile &amp; Account Settings</p>
@@ -421,18 +449,18 @@
         <div class="glass-card" style="padding: 28px;">
           <h2 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Key Design Takeaways</h2>
           <ul class="bullet-list">
-            <li>Consistent bottom tab navigation (Explore, Wishlist, Trips, Inbox, Profile) anchors multi-step travel tasks[cite: 15, 16, 17, 18].</li>
-            <li>Pairing visual destination imagery with scannable price, date, and status labels speeds up comparison[cite: 15, 16, 18].</li>
-            <li>Grouping trip history, messages, and account settings clearly reduces cognitive load throughout a trip[cite: 16, 17, 18].</li>
+            <li>Consistent bottom tab navigation (Explore, Wishlist, Trips, Inbox, Profile) anchors multi-step travel tasks.</li>
+            <li>Pairing visual destination imagery with scannable price, date, and status labels speeds up comparison.</li>
+            <li>Grouping trip history, messages, and account settings clearly reduces cognitive load throughout a trip.</li>
           </ul>
         </div>
 
         <div class="glass-card" style="padding: 28px;">
           <h2 class="about-subtitle gradient-text" style="margin-bottom: 14px;">Next Enhancements</h2>
           <ul class="bullet-list">
-            <li>Add interactive filter chips and map-view toggle states on the Explore flow[cite: 15].</li>
-            <li>Expand the listing detail view with interactive date-range and guest-count selectors[cite: 14].</li>
-            <li>Prototype quick-reply templates and trip check-in reminders inside Inbox and Trips[cite: 16, 18].</li>
+            <li>Add interactive filter chips and map-view toggle states on the Explore flow.</li>
+            <li>Expand the listing detail view with interactive date-range and guest-count selectors.</li>
+            <li>Prototype quick-reply templates and trip check-in reminders inside Inbox and Trips.</li>
           </ul>
         </div>
       </section>

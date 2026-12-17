@@ -146,32 +146,92 @@ const FRAME_EXT = '.jpg';
   /**
    * Preload 300 image frames asynchronously
    */
-  function preloadImages() {
+ 
+function preloadImages() {
     let completed = 0;
+    let nextIndex = 0;
 
     function checkProgress() {
-      loadedCount = completed;
-      const percent = Math.floor((completed / TOTAL_FRAMES) * 100);
+        loadedCount = completed;
 
-      if (loaderBar) loaderBar.style.width = `${percent}%`;
-      if (loaderPercent) loaderPercent.textContent = `${percent}%`;
-      if (loaderCount) loaderCount.textContent = `${completed} / ${TOTAL_FRAMES} FRAMES`;
+        const percent = Math.floor(
+            (completed / TOTAL_FRAMES) * 100
+        );
 
-      if (completed >= TOTAL_FRAMES) {
-        onAllLoaded();
-      }
+        if (loaderBar) {
+            loaderBar.style.width = `${percent}%`;
+        }
+
+        if (loaderPercent) {
+            loaderPercent.textContent = `${percent}%`;
+        }
+
+        if (loaderCount) {
+            loaderCount.textContent =
+                `${completed} / ${TOTAL_FRAMES} FRAMES`;
+        }
+
+        if (completed >= TOTAL_FRAMES) {
+            onAllLoaded();
+        }
     }
 
     function onAllLoaded() {
-      if (isReady) return;
-      isReady = true;
-      setTimeout(() => {
-        if (loader) loader.classList.add('hidden');
-        measureTrack();
-        updateScrollTarget();
-        drawFrame(Math.round(currentFrame));
-      }, 250);
+        if (isReady) return;
+
+        isReady = true;
+
+        setTimeout(() => {
+            if (loader) loader.classList.add('hidden');
+
+            measureTrack();
+            updateScrollTarget();
+            drawFrame(Math.round(currentFrame));
+        }, 250);
     }
+
+    // Allow the page to become usable before every frame loads.
+    setTimeout(() => {
+        if (!isReady && completed >= 15) {
+            onAllLoaded();
+        }
+    }, 4500);
+
+    // Load images gradually instead of starting 300 requests together.
+    function loadWorker() {
+        if (nextIndex >= TOTAL_FRAMES) return;
+
+        const index = nextIndex++;
+        const img = new Image();
+
+        images[index] = img;
+
+        img.onload = () => {
+            completed++;
+
+            if (index === 0) {
+                drawFrame(0);
+            }
+
+            checkProgress();
+            loadWorker();
+        };
+
+        img.onerror = () => {
+            completed++;
+            checkProgress();
+            loadWorker();
+        };
+
+        img.src = getFramePath(index);
+    }
+
+    const workerCount = IS_MOBILE ? 3 : 8;
+
+    for (let i = 0; i < workerCount; i++) {
+        loadWorker();
+    }
+}
 
     // Safety fallback so UI never stays stuck
     setTimeout(() => {

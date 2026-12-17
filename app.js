@@ -13,9 +13,13 @@
   'use strict';
 
   // --- Configuration ---
-  const TOTAL_FRAMES = 300;
-  const FRAME_PREFIX = 'frames/ezgif-frame-';
-  const FRAME_EXT = '.jpg';
+  const IS_MOBILE = window.matchMedia('(max-width: 768px)').matches;
+
+const TOTAL_FRAMES = IS_MOBILE ? 90 : 300;
+
+const ORIGINAL_TOTAL_FRAMES = 300;
+const FRAME_PREFIX = 'frames/ezgif-frame-';
+const FRAME_EXT = '.jpg';
 
   // --- DOM Elements ---
   const canvas = document.getElementById('animation-canvas');
@@ -53,10 +57,18 @@
   /**
    * Generates formatted frame path: frames/ezgif-frame-001.jpg
    */
-  function getFramePath(index) {
-    const numStr = String(index + 1).padStart(3, '0');
+ function getFramePath(index) {
+    const sourceIndex = IS_MOBILE
+        ? Math.round(
+            index * (ORIGINAL_TOTAL_FRAMES - 1) /
+            (TOTAL_FRAMES - 1)
+          )
+        : index;
+
+    const numStr = String(sourceIndex + 1).padStart(3, '0');
+
     return `${FRAME_PREFIX}${numStr}${FRAME_EXT}`;
-  }
+}
 
   /**
    * Pre-calculates scroll track dimensions to eliminate layout thrashing during scroll

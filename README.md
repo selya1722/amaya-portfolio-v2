@@ -1,4 +1,4 @@
-# Amaya Jayasekara — Portfolio & 3D Fantasy Achievement Experience
+# Amaya Jayasekara — Portfolio
 
 A recreation of [itsmeamaya.me](https://amaya-s-portfolio-hc5n.vercel.app/) with:
 - **Clean 4-Tab Navigation**: `Home`, `About`, `Projects`, `Contact`.

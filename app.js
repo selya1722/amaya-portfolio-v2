@@ -13,13 +13,9 @@
   'use strict';
 
   // --- Configuration ---
-  const IS_MOBILE = window.matchMedia('(max-width: 768px)').matches;
-
-const TOTAL_FRAMES = IS_MOBILE ? 90 : 300;
-
-const ORIGINAL_TOTAL_FRAMES = 300;
-const FRAME_PREFIX = 'frames/ezgif-frame-';
-const FRAME_EXT = '.jpg';
+  const TOTAL_FRAMES = 300;
+  const FRAME_PREFIX = 'frames/ezgif-frame-';
+  const FRAME_EXT = '.jpg';
 
   // --- DOM Elements ---
   const canvas = document.getElementById('animation-canvas');
@@ -57,18 +53,10 @@ const FRAME_EXT = '.jpg';
   /**
    * Generates formatted frame path: frames/ezgif-frame-001.jpg
    */
- function getFramePath(index) {
-    const sourceIndex = IS_MOBILE
-        ? Math.round(
-            index * (ORIGINAL_TOTAL_FRAMES - 1) /
-            (TOTAL_FRAMES - 1)
-          )
-        : index;
-
-    const numStr = String(sourceIndex + 1).padStart(3, '0');
-
+  function getFramePath(index) {
+    const numStr = String(index + 1).padStart(3, '0');
     return `${FRAME_PREFIX}${numStr}${FRAME_EXT}`;
-}
+  }
 
   /**
    * Pre-calculates scroll track dimensions to eliminate layout thrashing during scroll
@@ -146,92 +134,32 @@ const FRAME_EXT = '.jpg';
   /**
    * Preload 300 image frames asynchronously
    */
- 
-function preloadImages() {
+  function preloadImages() {
     let completed = 0;
-    let nextIndex = 0;
 
     function checkProgress() {
-        loadedCount = completed;
+      loadedCount = completed;
+      const percent = Math.floor((completed / TOTAL_FRAMES) * 100);
 
-        const percent = Math.floor(
-            (completed / TOTAL_FRAMES) * 100
-        );
+      if (loaderBar) loaderBar.style.width = `${percent}%`;
+      if (loaderPercent) loaderPercent.textContent = `${percent}%`;
+      if (loaderCount) loaderCount.textContent = `${completed} / ${TOTAL_FRAMES} FRAMES`;
 
-        if (loaderBar) {
-            loaderBar.style.width = `${percent}%`;
-        }
-
-        if (loaderPercent) {
-            loaderPercent.textContent = `${percent}%`;
-        }
-
-        if (loaderCount) {
-            loaderCount.textContent =
-                `${completed} / ${TOTAL_FRAMES} FRAMES`;
-        }
-
-        if (completed >= TOTAL_FRAMES) {
-            onAllLoaded();
-        }
+      if (completed >= TOTAL_FRAMES) {
+        onAllLoaded();
+      }
     }
 
     function onAllLoaded() {
-        if (isReady) return;
-
-        isReady = true;
-
-        setTimeout(() => {
-            if (loader) loader.classList.add('hidden');
-
-            measureTrack();
-            updateScrollTarget();
-            drawFrame(Math.round(currentFrame));
-        }, 250);
+      if (isReady) return;
+      isReady = true;
+      setTimeout(() => {
+        if (loader) loader.classList.add('hidden');
+        measureTrack();
+        updateScrollTarget();
+        drawFrame(Math.round(currentFrame));
+      }, 250);
     }
-
-    // Allow the page to become usable before every frame loads.
-    setTimeout(() => {
-        if (!isReady && completed >= 15) {
-            onAllLoaded();
-        }
-    }, 4500);
-
-    // Load images gradually instead of starting 300 requests together.
-    function loadWorker() {
-        if (nextIndex >= TOTAL_FRAMES) return;
-
-        const index = nextIndex++;
-        const img = new Image();
-
-        images[index] = img;
-
-        img.onload = () => {
-            completed++;
-
-            if (index === 0) {
-                drawFrame(0);
-            }
-
-            checkProgress();
-            loadWorker();
-        };
-
-        img.onerror = () => {
-            completed++;
-            checkProgress();
-            loadWorker();
-        };
-
-        img.src = getFramePath(index);
-    }
-
-    const workerCount = IS_MOBILE ? 3 : 8;
-
-    for (let i = 0; i < workerCount; i++) {
-        loadWorker();
-    }
-}
 
     // Safety fallback so UI never stays stuck
     setTimeout(() => {

@@ -13,9 +13,16 @@
   'use strict';
 
   // --- Configuration ---
-  const TOTAL_FRAMES = 300;
-  const FRAME_PREFIX = 'frames/ezgif-frame-';
-  const FRAME_EXT = '.jpg';
+  // --- Configuration ---
+const TOTAL_FRAMES = 300;
+
+// Optimize image sequence for mobile and reduced-motion devices
+const MOBILE_FRAME_MODE = window.matchMedia(
+  '(max-width: 768px), (pointer: coarse), (prefers-reduced-motion: reduce)'
+).matches;
+
+const FRAME_PREFIX = 'frames/ezgif-frame-';
+const FRAME_EXT = '.jpg';
 
   // --- DOM Elements ---
   const canvas = document.getElementById('animation-canvas');
@@ -71,23 +78,32 @@
   /**
    * Adjusts canvas dimensions for high-DPI (Retina) displays with high-fidelity smoothing
    */
-  function resizeCanvas() {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    const displayWidth = window.innerWidth;
-    const displayHeight = window.innerHeight;
+ function resizeCanvas() {
+  const dpr = Math.min(
+    window.devicePixelRatio || 1,
+    MOBILE_FRAME_MODE ? 1 : 2
+  );
 
-    const targetW = Math.floor(displayWidth * dpr);
-    const targetH = Math.floor(displayHeight * dpr);
+  const displayWidth = window.innerWidth;
+  const displayHeight = window.innerHeight;
 
-    if (canvas.width !== targetW || canvas.height !== targetH) {
-      canvas.width = targetW;
-      canvas.height = targetH;
-      ctx.imageSmoothingEnabled = true;
-      ctx.imageSmoothingQuality = 'high';
-      lastDrawnIndex = -1;
-      drawFrame(Math.round(currentFrame));
-    }
+  const targetW = Math.floor(displayWidth * dpr);
+  const targetH = Math.floor(displayHeight * dpr);
+
+  if (canvas.width !== targetW || canvas.height !== targetH) {
+    canvas.width = targetW;
+    canvas.height = targetH;
+
+    ctx.imageSmoothingEnabled = true;
+    ctx.imageSmoothingQuality = 'high';
+
+    lastDrawnIndex = -1;
+
+    drawFrame(
+      MOBILE_FRAME_MODE ? 0 : Math.round(currentFrame)
+    );
   }
+}
 
   /**
    * Fast canvas draw with object-fit cover math and fallback to nearest cached frame
@@ -134,32 +150,111 @@
   /**
    * Preload 300 image frames asynchronously
    */
-  function preloadImages() {
-    let completed = 0;
+ function preloadImages() {
+  let completed = 0;
 
-    function checkProgress() {
-      loadedCount = completed;
-      const percent = Math.floor((completed / TOTAL_FRAMES) * 100);
+  function checkProgress() {
+    loadedCount = completed;
 
-      if (loaderBar) loaderBar.style.width = `${percent}%`;
-      if (loaderPercent) loaderPercent.textContent = `${percent}%`;
-      if (loaderCount) loaderCount.textContent = `${completed} / ${TOTAL_FRAMES} FRAMES`;
+    const totalToLoad = MOBILE_FRAME_MODE ? 1 : TOTAL_FRAMES;
+    const percent = Math.floor(
+      (completed / totalToLoad) * 100
+    );
 
-      if (completed >= TOTAL_FRAMES) {
-        onAllLoaded();
+    if (loaderBar) {
+      loaderBar.style.width = `${percent}%`;
+    }
+
+    if (loaderPercent) {
+      loaderPercent.textContent = `${percent}%`;
+    }
+
+    if (loaderCount) {
+      loaderCount.textContent = MOBILE_FRAME_MODE
+        ? 'MOBILE OPTIMIZED'
+        : `${completed} / ${TOTAL_FRAMES} FRAMES`;
+    }
+
+    if (completed >= totalToLoad) {
+      onAllLoaded();
+    }
+  }
+
+  function onAllLoaded() {
+    if (isReady) return;
+
+    isReady = true;
+
+    setTimeout(() => {
+      if (loader) {
+        loader.classList.add('hidden');
+      }
+
+      measureTrack();
+      updateScrollTarget();
+
+      drawFrame(
+        MOBILE_FRAME_MODE ? 0 : Math.round(currentFrame)
+      );
+    }, 250);
+  }
+
+  // Load first image
+  const firstImg = new Image();
+
+  images[0] = firstImg;
+
+  firstImg.onload = () => {
+    completed++;
+
+    drawFrame(0);
+
+    if ('decode' in firstImg) {
+      firstImg.decode().catch(() => {});
+    }
+
+    checkProgress();
+  };
+
+  firstImg.onerror = () => {
+    completed++;
+
+    if (MOBILE_FRAME_MODE) {
+      if (loaderCount) {
+        loaderCount.textContent =
+          'CONTINUING WITHOUT ANIMATION';
       }
     }
 
-    function onAllLoaded() {
-      if (isReady) return;
-      isReady = true;
-      setTimeout(() => {
-        if (loader) loader.classList.add('hidden');
-        measureTrack();
-        updateScrollTarget();
-        drawFrame(Math.round(currentFrame));
-      }, 250);
-    }
+    checkProgress();
+  };
+
+  firstImg.src = getFramePath(0);
+
+  // Mobile: stop after loading one frame
+  if (MOBILE_FRAME_MODE) {
+    return;
+  }
+
+  // Desktop: load remaining 299 frames
+  for (let i = 1; i < TOTAL_FRAMES; i++) {
+    const img = new Image();
+
+    images[i] = img;
+
+    img.onload = () => {
+      completed++;
+      checkProgress();
+    };
+
+    img.onerror = () => {
+      completed++;
+      checkProgress();
+    };
+
+    img.src = getFramePath(i);
+  }
+}
 
     // Safety fallback so UI never stays stuck
     setTimeout(() => {
@@ -252,10 +347,45 @@
   /**
    * Main RAF Render Loop with Delta-Time Normalized Sub-Pixel Smoothing
    */
-  function tick(timestamp) {
-    if (!lastTime) lastTime = timestamp;
-    const dt = Math.min((timestamp - lastTime) / 1000, 0.1);
+ function tick(timestamp) {
+  if (!lastTime) {
     lastTime = timestamp;
+  }
+
+  const dt = Math.min(
+    (timestamp - lastTime) / 1000,
+    0.1
+  );
+
+  lastTime = timestamp;
+
+  const diff = targetFrame - currentFrame;
+
+  if (Math.abs(diff) < 0.004) {
+    currentFrame = targetFrame;
+  } else {
+    const decay = 1 - Math.exp(-7.2 * dt);
+    currentFrame += diff * decay;
+  }
+
+  const frameToDraw = Math.round(currentFrame);
+
+  // Only animate the image sequence on desktop
+  if (
+    !MOBILE_FRAME_MODE &&
+    frameToDraw !== lastDrawnIndex
+  ) {
+    drawFrame(frameToDraw);
+  }
+
+  // Keep storytelling panels working on mobile
+  const currentProgress =
+    currentFrame / (TOTAL_FRAMES - 1);
+
+  updateNarrativePanels(currentProgress);
+
+  requestAnimationFrame(tick);
+}
 
     // Delta-time normalized exponential smoothing for consistent feel across 60Hz - 240Hz
     const diff = targetFrame - currentFrame;
